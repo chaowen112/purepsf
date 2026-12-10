@@ -78,11 +78,13 @@ parser is still an explicit stub, so monthly figures must not be fabricated or
 treated as refreshed until that parser is implemented and a URA workbook is
 provided.
 
-## Production deploy (single host)
+## Production deploy
 
 ```bash
-cp .env.example .env       # set POSTGRES_PASSWORD, URA_ACCESS_KEY, ONEMAP_* etc.
-docker compose up -d       # postgres + backend + nginx (only :80 exposed)
+cp .env.example .env       # set database credentials, URA_ACCESS_KEY, ONEMAP_* etc.
+# Set COMPOSE_POSTGRES_HOST (and optionally COMPOSE_POSTGRES_PORT) in .env
+# to an existing PostgreSQL server with the purePSF schema and PostGIS.
+docker compose up -d       # backend + nginx; no local database is started
 # First time: load polygons, then run ETLs inside the `etl` profile.
 docker compose --profile etl run --rm etl ura-transactions
 docker compose --profile etl run --rm etl hdb-property-info
@@ -98,12 +100,16 @@ Topology:
  host  ─── :80 ───►  nginx (frontend)
                       ├── /assets/*  → static
                       └── /api/* /healthz /p/* → backend:8080  (internal-only network)
-                                            └── postgres:5432  (internal-only)
+                                            └── configured PostgreSQL server
 ```
 
-Only the frontend publishes a port. Postgres is reachable on `127.0.0.1:5432`
-of the host for ad-hoc psql/ETL from outside the container. The `etl` service
-is a one-shot runner — `docker compose --profile etl run --rm etl <subcommand>`.
+The Compose ETL runner and `make psql` / `make verify-db` use the same database
+settings as the backend. Native commands use `DATABASE_URL` in `.env`; point it
+to the same server if running native ETL or the Go backend directly.
+
+For local development only, leave `COMPOSE_POSTGRES_HOST` unset and run
+`make local-db` before `make up`. That optional database binds to loopback.
+The `etl` service is a one-shot runner — `docker compose --profile etl run --rm etl <subcommand>`.
 
 ## Endpoints
 

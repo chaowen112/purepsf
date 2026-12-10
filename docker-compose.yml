@@ -1,15 +1,14 @@
-# purePSF — single-host production stack.
+# purePSF — application stack with an optional local development database.
 #
-#   docker compose up -d                  # postgres + backend + frontend
+#   docker compose up -d                  # backend + frontend against the configured DB
+#   docker compose up -d --wait postgres  # explicitly start a local development DB
 #   docker compose --profile etl run --rm etl ura-transactions
 #   docker compose --profile etl run --rm etl planning-subzones --file /data/mp19_subzones.geojson
 #
-# Only the frontend publishes a host port. Postgres is bound to localhost
-# (still useful for native ETL/psql). Backend is internal-only.
-
 services:
   postgres:
     image: postgis/postgis:16-3.4
+    profiles: [local-db]
     container_name: purepsf-postgres
     restart: unless-stopped
     environment:
@@ -18,7 +17,7 @@ services:
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
     ports:
       # Bind to loopback only so the DB isn't reachable from the public iface.
-      - "192.168.0.10:${POSTGRES_PORT:-5432}:5432"
+      - "127.0.0.1:${POSTGRES_PORT:-5432}:5432"
     volumes:
       - pgdata:/var/lib/postgresql/data
       # Init script runs schema.sql + every migration in order on first start.
@@ -38,14 +37,11 @@ services:
     image: purepsf-backend:latest
     container_name: purepsf-backend
     restart: unless-stopped
-    depends_on:
-      postgres:
-        condition: service_healthy
     environment:
-      DATABASE_URL: postgres://${POSTGRES_USER:-purepsf}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-purepsf}?sslmode=disable
+      DATABASE_URL: postgres://${POSTGRES_USER:-purepsf}:${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}@${COMPOSE_POSTGRES_HOST:-postgres}:${COMPOSE_POSTGRES_PORT:-5432}/${POSTGRES_DB:-purepsf}?sslmode=${POSTGRES_SSLMODE:-disable}
       BACKEND_PORT: "8080"
       BACKEND_LOG_LEVEL: ${BACKEND_LOG_LEVEL:-info}
-    # No published port — frontend (nginx) reverse-proxies via the internal network.
+    # Frontend nginx uses the internal network. The host port also serves direct probes.
     expose: ["8080"]
     ports:
       - "${BACKEND_PORT:-8080}:8080"
@@ -71,17 +67,27 @@ services:
       dockerfile: Dockerfile
     image: purepsf-etl:latest
     profiles: [etl]
-    depends_on:
-      postgres:
-        condition: service_healthy
     environment:
-      DATABASE_URL: postgres://${POSTGRES_USER:-purepsf}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-purepsf}?sslmode=disable
+      DATABASE_URL: postgres://${POSTGRES_USER:-purepsf}:${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}@${COMPOSE_POSTGRES_HOST:-postgres}:${COMPOSE_POSTGRES_PORT:-5432}/${POSTGRES_DB:-purepsf}?sslmode=${POSTGRES_SSLMODE:-disable}
       URA_ACCESS_KEY: ${URA_ACCESS_KEY:-}
       ONEMAP_EMAIL: ${ONEMAP_EMAIL:-}
       ONEMAP_PASSWORD: ${ONEMAP_PASSWORD:-}
     volumes:
       - ./data:/data:ro
       - etl-cache:/home/etl/.cache
+    networks: [internal]
+
+  psql:
+    image: postgres:16-alpine
+    profiles: [db-tools]
+    entrypoint: [psql]
+    environment:
+      PGHOST: ${COMPOSE_POSTGRES_HOST:-postgres}
+      PGPORT: ${COMPOSE_POSTGRES_PORT:-5432}
+      PGUSER: ${POSTGRES_USER:-purepsf}
+      PGDATABASE: ${POSTGRES_DB:-purepsf}
+      PGPASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+      PGSSLMODE: ${POSTGRES_SSLMODE:-disable}
     networks: [internal]
 
 volumes:
