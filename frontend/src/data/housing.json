@@ -1,0 +1,3677 @@
+{
+  "asOf": "2026-12-27",
+  "urls": {
+    "resale": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/20261023-3rd-quarter-2026-public-housing-data-and-upcoming-flat-supply/Annex-C.pdf",
+    "rent": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/20261023-3rd-quarter-2026-public-housing-data-and-upcoming-flat-supply/Annex-D.pdf",
+    "feb": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/hdb-launches-9012-flats-in-february-2026-bto-and-sbf-exercises/Annex-A.pdf",
+    "nov": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/hdb-launches-7964-flats-across-seven-projects-in-nov-2026-bto-sales-exercise/Annex-A---Nov-2026-BTO---Final.pdf",
+    "june": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/20260617-HDB-Launches-6952-Flats-Across-7-Projects-in-June-2026-BTO-Sales-Exercise/Annex-A.pdf",
+    "ura": "https://isomer-user-content.by.gov.sg/467/1ccc8242-49ac-4bd6-b3a5-1b06799891f3/06%20URA%20Vacant%20Sites%20%28online%20version%29.xlsx",
+    "ec": "https://www.hdb.gov.sg/-/media/business-partners/land-developers-and-land-users/buying-land-land-sales/sites-sold-by-hdb/ec-sites-sold.pdf?hash=60DB83045B226461EC2B9CDEC5DBECF0&sc_lang=en",
+    "plan": "https://isomer-user-content.by.gov.sg/467/b2e04cb1-4064-447a-9c83-34cc76a2656e/pr26-86a.pdf",
+    "news": "https://www.hdb.gov.sg/hdb-pulse/news/2026/hdb-to-launch-around-20000-bto-flats-in-2027",
+    "classes": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/finding-a-new-flat/standard-plus-and-prime-housing-framework",
+    "archive": "https://www.ura.gov.sg/land-sales/past-sales-sites/",
+    "mof": "https://www.mof.gov.sg/news-resources/newsroom/impact-of-hdb-resale-prices-on-process-of-valuing-land-for-bto-flats/",
+    "sites": "https://www.straitstimes.com/singapore/housing/feb-2027-bto-launch-to-include-second-mount-pleasant-project-bishan-flats-with-shorter-waiting-times",
+    "sbfdata": "https://services-homes.hdb.gov.sg/sales/application-rate/SBF/202602",
+    "hfe": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/overview-of-new-flat-buying-process",
+    "edge": "https://www.edgeprop.sg/property-news/february-2027-bto-exercise-offer-4300-flats-bishan-toa-payoh-tampines-and-tengah"
+  },
+  "awards": [
+    {
+      "date": "2026-12-08",
+      "site": "East Coast Road",
+      "area": "Bedok",
+      "kind": "Residential",
+      "buyer": "Teambuild Village Pte Ltd and Macritchie Developments Pte. Ltd.",
+      "gfa": 8805,
+      "amount": 142258000,
+      "bids": 5,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2026-11-04",
+      "site": "Orchard Boulevard",
+      "area": "Orchard",
+      "kind": "Residential",
+      "buyer": "Intrepid Investments Pte. Ltd. and TID Residential Pte. Ltd.",
+      "gfa": 9627,
+      "amount": 181861924,
+      "bids": 5,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2026-10-26",
+      "site": "Marina Gardens Lane",
+      "area": "Marina South",
+      "kind": "Mixed",
+      "buyer": "EL Development Pte Ltd",
+      "gfa": 33642,
+      "amount": 450100000,
+      "bids": 1,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2026-10-15",
+      "site": "Canberra Drive",
+      "area": "Sembawang",
+      "kind": "EC",
+      "buyer": "SNC3 Realty Pte. Ltd., HS Invesco Pte. Ltd. and Kay Lim Realty Pte. Ltd.",
+      "gfa": 18457,
+      "amount": 163903000.0,
+      "bids": 13,
+      "parcel": "Sembawang E9",
+      "project": "",
+      "sale": null,
+      "nextBid": 159434000.0
+    },
+    {
+      "date": "2026-09-18",
+      "site": "Lorong Puntong / Sin Ming Avenue",
+      "area": "Bishan",
+      "kind": "Residential",
+      "buyer": "Eco World Development (S) Pte. Ltd.",
+      "gfa": 11994,
+      "amount": 208099000,
+      "bids": 7,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2026-09-04",
+      "site": "New Upper Changi Road",
+      "area": "Bedok",
+      "kind": "Residential",
+      "buyer": "United Venture Development (Daisy) Pte. Ltd. and CL Sapphire Pte. Ltd.",
+      "gfa": 86154,
+      "amount": 1425388000,
+      "bids": 4,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2026-08-07",
+      "site": "Berlayar Drive",
+      "area": "Bukit Merah",
+      "kind": "Residential",
+      "buyer": "Intrepid Investments Pte. Ltd. and GuocoLand (Singapore) Pte. Ltd.",
+      "gfa": 35369,
+      "amount": 576778554,
+      "bids": 1,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2026-07-20",
+      "site": "Bayshore Drive",
+      "area": "Bedok",
+      "kind": "Mixed",
+      "buyer": "Gemini Residential Pte. Ltd. and Gemini Trustee Pte. Ltd. (as trustee-manager of Gemini Mall Trust)",
+      "gfa": 149398,
+      "amount": 2128000000,
+      "bids": 3,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2026-06-23",
+      "site": "River Valley Green (Parcel C)",
+      "area": "River Valley",
+      "kind": "Residential",
+      "buyer": "SMCL Haven 3 Pte. Ltd. and CSC Land Group (Singapore) Pte. Ltd.",
+      "gfa": 40306,
+      "amount": 750569199,
+      "bids": 4,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2026-06-16",
+      "site": "Peck Hay Road",
+      "area": "Newton",
+      "kind": "Residential",
+      "buyer": "CDL Constellation Pte. Ltd. and Garden Estates (Pte.) Limited",
+      "gfa": 27017,
+      "amount": 542400000,
+      "bids": 4,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2026-05-12",
+      "site": "Holland Plain",
+      "area": "Bukit Timah",
+      "kind": "Residential",
+      "buyer": "Sim Lian Land Pte Ltd and Sim Lian Development Pte Ltd",
+      "gfa": 28291,
+      "amount": 454000000,
+      "bids": 1,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2026-05-04",
+      "site": "Dunearn Road",
+      "area": "Bukit Timah",
+      "kind": "Mixed",
+      "buyer": "Winrich Investment Pte. Ltd. and Metrobilt Construction Pte Ltd",
+      "gfa": 30474,
+      "amount": 532999999,
+      "bids": 6,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2026-04-21",
+      "site": "Miltonia Close",
+      "area": "Yishun",
+      "kind": "EC",
+      "buyer": "Hoi Hup Realty Pte Ltd",
+      "gfa": 43264,
+      "amount": 340850000.0,
+      "bids": 3,
+      "parcel": "Yishun E13",
+      "project": "",
+      "sale": null,
+      "nextBid": 312009222.0
+    },
+    {
+      "date": "2026-04-10",
+      "site": "Kallang Close",
+      "area": "Kallang",
+      "kind": "Residential",
+      "buyer": "Frasers Property Phoenix Pte. Ltd. and MJR Investment Pte. Ltd.",
+      "gfa": 40098,
+      "amount": 610750000,
+      "bids": 4,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2026-03-31",
+      "site": "Dover Drive",
+      "area": "Queenstown",
+      "kind": "Mixed",
+      "buyer": "CNQC Realty (Prime) Pte. Ltd., Forsea Residence Pte. Ltd. and Jianan Realty Investments (1) Pte. Ltd.",
+      "gfa": 56773,
+      "amount": 951000999,
+      "bids": 6,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2026-03-06",
+      "site": "Lentor Central",
+      "area": "Ang Mo Kio",
+      "kind": "Residential",
+      "buyer": "GuocoLand (Singapore) Pte. Ltd., Intrepid Investments Pte. Ltd. and TID Residential Pte. Ltd.",
+      "gfa": 47778,
+      "amount": 657100000,
+      "bids": 5,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2026-02-10",
+      "site": "Tanjong Rhu Road",
+      "area": "Kallang",
+      "kind": "Residential",
+      "buyer": "CDL Constellation Pte. Ltd. and Bedrock Ventures Pte. Ltd.",
+      "gfa": 45286,
+      "amount": 709252000,
+      "bids": 5,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2026-01-28",
+      "site": "Dairy Farm Walk",
+      "area": "Bukit Panjang",
+      "kind": "Residential",
+      "buyer": "ABR Holdings Limited, LWH Holdings Pte. Ltd., Macly Capital Pte Ltd and RP Ventures Pte Ltd",
+      "gfa": 41222,
+      "amount": 427000268,
+      "bids": 5,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2026-01-20",
+      "site": "Woodlands Drive 17",
+      "area": "Woodlands",
+      "kind": "EC",
+      "buyer": "Sim Lian Land Pte Ltd & Sim Lian Development Pte Ltd",
+      "gfa": 56658,
+      "amount": 484000000.0,
+      "bids": 3,
+      "parcel": "Woodlands E10",
+      "project": "",
+      "sale": null,
+      "nextBid": 482093836.0
+    },
+    {
+      "date": "2025-12-02",
+      "site": "Bedok Rise",
+      "area": "Bedok",
+      "kind": "Residential",
+      "buyer": "Bellis Residential Pte. Ltd.",
+      "gfa": 32470,
+      "amount": 464800000,
+      "bids": 10,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2025-11-21",
+      "site": "Bukit Timah Road",
+      "area": "Newton",
+      "kind": "Residential",
+      "buyer": "HH Investment Private Limited",
+      "gfa": 28907,
+      "amount": 566291711.95,
+      "bids": 8,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2025-11-20",
+      "site": "Telok Blangah Road",
+      "area": "Bukit Merah",
+      "kind": "Residential",
+      "buyer": "Kingsford Huray Development Pte Ltd",
+      "gfa": 64340,
+      "amount": 918300400,
+      "bids": 3,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2025-10-31",
+      "site": "Upper Thomson Road (Parcel A)",
+      "area": "Yishun",
+      "kind": "Mixed",
+      "buyer": "Wee Hur Property Pte Ltd and GSC Holdings Pte Ltd",
+      "gfa": 53729,
+      "amount": 613939000,
+      "bids": 5,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2025-10-16",
+      "site": "Dorset Road",
+      "area": "Kallang",
+      "kind": "Residential",
+      "buyer": "United Venture Development (2022) Pte. Ltd.",
+      "gfa": 36397,
+      "amount": 524300800,
+      "bids": 9,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2025-09-26",
+      "site": "Sembawang Road",
+      "area": "Sembawang",
+      "kind": "EC",
+      "buyer": "Oriental Pacific Development Pte. Ltd.",
+      "gfa": 26555,
+      "amount": 197777000.0,
+      "bids": 4,
+      "parcel": "Sembawang E8",
+      "project": "",
+      "sale": null,
+      "nextBid": 190089000.0
+    },
+    {
+      "date": "2025-09-10",
+      "site": "Chuan Grove (1H2025)",
+      "area": "Serangoon",
+      "kind": "Residential",
+      "buyer": "Sing Holdings Residential Pte. Ltd. and Sunway Developments Pte. Ltd.",
+      "gfa": 43543,
+      "amount": 623910000,
+      "bids": 5,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2025-08-26",
+      "site": "Woodlands Drive 17",
+      "area": "Woodlands",
+      "kind": "EC",
+      "buyer": "CDL Divine Pte. Ltd.",
+      "gfa": 42853,
+      "amount": 360899000.0,
+      "bids": 5,
+      "parcel": "Woodlands E8",
+      "project": "Wynwood Grand",
+      "sale": null,
+      "nextBid": 360280000.0
+    },
+    {
+      "date": "2025-08-26",
+      "site": "Senja Close",
+      "area": "Bukit Panjang",
+      "kind": "EC",
+      "buyer": "CDL Constellation Pte. Ltd.",
+      "gfa": 30478,
+      "amount": 252899000.0,
+      "bids": 5,
+      "parcel": "Bukit Panjang E6",
+      "project": "Solano Grand",
+      "sale": null,
+      "nextBid": 238008888.0
+    },
+    {
+      "date": "2025-08-07",
+      "site": "Holland Link",
+      "area": "Bukit Timah",
+      "kind": "Residential",
+      "buyer": "Sim Lian Land Pte Ltd and Sim Lian Development Pte Ltd",
+      "gfa": 23897,
+      "amount": 368368368,
+      "bids": 5,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2025-07-17",
+      "site": "Chuan Grove",
+      "area": "Serangoon",
+      "kind": "Residential",
+      "buyer": "Sing Holdings Residential Pte. Ltd. and Sunway Developments Pte. Ltd.",
+      "gfa": 47495,
+      "amount": 703600000,
+      "bids": 7,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2025-07-03",
+      "site": "Dunearn Road",
+      "area": "Bukit Timah",
+      "kind": "Residential",
+      "buyer": "CSC Land Group (Singapore) Pte. Ltd., Sekisui House, Ltd. and Frasers Property Phoenix II Pte. Ltd.",
+      "gfa": 32381,
+      "amount": 491454208,
+      "bids": 9,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2025-06-09",
+      "site": "Lakeside Drive",
+      "area": "Jurong West",
+      "kind": "Mixed",
+      "buyer": "CDL Polaris Properties Pte. Ltd. and CDL Polaris Commercial Pte. Ltd.",
+      "gfa": 49895,
+      "amount": 608000000,
+      "bids": 6,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2025-04-09",
+      "site": "Lentor Gardens",
+      "area": "Ang Mo Kio",
+      "kind": "Residential",
+      "buyer": "Kingsford Huray Development Pte Ltd",
+      "gfa": 43343,
+      "amount": 429230000,
+      "bids": 2,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2025-03-28",
+      "site": "Bayshore Road",
+      "area": "Bedok",
+      "kind": "Residential",
+      "buyer": "Sing-Haiyi Garnet Pte. Ltd.",
+      "gfa": 44089,
+      "amount": 658888998,
+      "bids": 8,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2025-03-13",
+      "site": "Media Circle (Parcel A)",
+      "area": "Queenstown",
+      "kind": "Mixed",
+      "buyer": "CNQC Realty (Bloomsbury) Pte. Ltd., Forsea Residence Pte. Ltd. and Hoovasun Holding Pte. Ltd.",
+      "gfa": 28230,
+      "amount": 315000000,
+      "bids": 3,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2025-02-13",
+      "site": "River Valley Green (Parcel B)",
+      "area": "River Valley",
+      "kind": "Mixed",
+      "buyer": "GLL B Pte. Ltd.",
+      "gfa": 41076,
+      "amount": 627835896,
+      "bids": 5,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2025-01-21",
+      "site": "Dairy Farm Walk",
+      "area": "Bukit Panjang",
+      "kind": "Residential",
+      "buyer": "SNC2 Realty Pte. Ltd., Apex Asia Alpha Investment Two Pte. Ltd., Soon Li Heng Civil Engineering Pte Ltd and Kay Lim Realty Pte. Ltd.",
+      "gfa": 45951,
+      "amount": 504515000,
+      "bids": 2,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2025-01-21",
+      "site": "Tengah Garden Avenue",
+      "area": "Tengah",
+      "kind": "Mixed",
+      "buyer": "Intrepid Investments Pte. Ltd., CSC Land Group (Singapore) Pte. Ltd. and GuocoLand (Singapore) Pte. Ltd.",
+      "gfa": 76376,
+      "amount": 675000000,
+      "bids": 3,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2024-11-26",
+      "site": "Faber Walk",
+      "area": "Clementi",
+      "kind": "Residential",
+      "buyer": "GuocoLand (Singapore) Pte. Ltd., TID Residential Pte. Ltd. and Intrepid Investments Pte. Ltd.",
+      "gfa": 36114,
+      "amount": 349857988,
+      "bids": 3,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2024-11-08",
+      "site": "Tampines Street 95",
+      "area": "Tampines",
+      "kind": "EC",
+      "buyer": "Sim Lian Land Pte Ltd and Sim Lian Development Pte Ltd",
+      "gfa": 56223,
+      "amount": 465000000.0,
+      "bids": 5,
+      "parcel": "Tampines E18",
+      "project": "Rivelle Tampines",
+      "sale": {
+        "id": 2064,
+        "count": 470,
+        "start": "2026-03-01",
+        "end": "2026-10-01",
+        "psf": 1933
+      },
+      "nextBid": 457520000.0
+    },
+    {
+      "date": "2024-08-16",
+      "site": "Jalan Loyang Besar",
+      "area": "Pasir Ris",
+      "kind": "EC",
+      "buyer": "CNQC Realty (Progressive) Pte. Ltd., Forsea Residence Pte. Ltd. and ZACD Laserblue Pte. Ltd.",
+      "gfa": 71014,
+      "amount": 557000000.0,
+      "bids": 4,
+      "parcel": "Pasir Ris E11",
+      "project": "Coastal Cabana",
+      "sale": {
+        "id": 3501,
+        "count": 448,
+        "start": "2026-01-01",
+        "end": "2026-11-01",
+        "psf": 1795
+      },
+      "nextBid": 538888888.0
+    },
+    {
+      "date": "2024-08-07",
+      "site": "Margaret Drive",
+      "area": "Queenstown",
+      "kind": "Residential",
+      "buyer": "Intrepid Investments Pte. Ltd., Hong Realty (Private) Limited and GuocoLand (Singapore) Pte. Ltd.",
+      "gfa": 39994,
+      "amount": 497000000,
+      "bids": 2,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2024-08-07",
+      "site": "Zion Road (Parcel B)",
+      "area": "Bukit Merah",
+      "kind": "Residential",
+      "buyer": "Valerian Residential Pte. Ltd.",
+      "gfa": 52002,
+      "amount": 730088888,
+      "bids": 2,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2024-08-07",
+      "site": "Canberra Crescent",
+      "area": "Sembawang",
+      "kind": "Residential",
+      "buyer": "Peak Nature Pte Ltd and Huatland Development Pte. Ltd.",
+      "gfa": 32698,
+      "amount": 279000800,
+      "bids": 3,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2024-08-07",
+      "site": "De Souza Avenue",
+      "area": "Bukit Timah",
+      "kind": "Residential",
+      "buyer": "SL Capital (8) Pte Ltd",
+      "gfa": 30793,
+      "amount": 278900000,
+      "bids": 2,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2024-06-27",
+      "site": "River Valley Green (Parcel A)",
+      "area": "River Valley",
+      "kind": "Residential",
+      "buyer": "Winchamp Investment Pte. Ltd.",
+      "gfa": 32527,
+      "amount": 463999999,
+      "bids": 2,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2024-05-20",
+      "site": "Holland Drive",
+      "area": "Queenstown",
+      "kind": "Residential",
+      "buyer": "Holly Development Pte. Ltd.",
+      "gfa": 58224,
+      "amount": 805390000,
+      "bids": 3,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2024-04-16",
+      "site": "Zion Road (Parcel A)",
+      "area": "Bukit Merah",
+      "kind": "Mixed",
+      "buyer": "CDL-MFA Vega Property Pte. Ltd. and CDL-MFA Altair Property Pte. Ltd.",
+      "gfa": 85557,
+      "amount": 1106888000,
+      "bids": 1,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2024-04-16",
+      "site": "Upper Thomson Road (Parcel B)",
+      "area": "Yishun",
+      "kind": "Residential",
+      "buyer": "GuocoLand (Singapore) Pte. Ltd. and Intrepid Investments Pte. Ltd.",
+      "gfa": 80060,
+      "amount": 779555000,
+      "bids": 1,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2024-02-21",
+      "site": "Orchard Boulevard",
+      "area": "River Valley",
+      "kind": "Mixed",
+      "buyer": "United Venture Development (No.7) Pte. Ltd.",
+      "gfa": 24610,
+      "amount": 428280980,
+      "bids": 4,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2024-02-14",
+      "site": "Plantation Close",
+      "area": "Tengah",
+      "kind": "EC",
+      "buyer": "Hoi Hup Realty Pte Ltd and Sunway Developments Pte. Ltd.",
+      "gfa": 56107,
+      "amount": 423380000.0,
+      "bids": 4,
+      "parcel": "Tengah E3",
+      "project": "Otto Place",
+      "sale": {
+        "id": 3817,
+        "count": 467,
+        "start": "2025-07-01",
+        "end": "2026-09-01",
+        "psf": 1754
+      },
+      "nextBid": 416888888.0
+    },
+    {
+      "date": "2024-02-08",
+      "site": "Media Circle",
+      "area": "Queenstown",
+      "kind": "Mixed",
+      "buyer": "CNQC Realty (Clementi) Pte. Ltd. and Forsea Residence Pte. Ltd",
+      "gfa": 30834,
+      "amount": 395288889,
+      "bids": 3,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2023-11-15",
+      "site": "Clementi Avenue 1",
+      "area": "Clementi",
+      "kind": "Residential",
+      "buyer": "CSC Land Group (Singapore) Pte. Ltd. and Caspian Residential 3 Pte. Ltd.",
+      "gfa": 47079,
+      "amount": 633447945,
+      "bids": 6,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2023-11-15",
+      "site": "Pine Grove (Parcel B)",
+      "area": "Bukit Timah",
+      "kind": "Residential",
+      "buyer": "Golden Ray Edge 3 Pte. Ltd.",
+      "gfa": 52583,
+      "amount": 692388000,
+      "bids": 3,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2023-11-15",
+      "site": "Lorong 1 Toa Payoh",
+      "area": "Toa Payoh",
+      "kind": "Residential",
+      "buyer": "CDL Constellation Pte. Ltd., Frasers Property Phoenix Pte. Ltd. and Sekisui House, Ltd.",
+      "gfa": 66121,
+      "amount": 968000000,
+      "bids": 3,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2023-10-09",
+      "site": "Tampines Street 62 (Parcel B)",
+      "area": "Tampines",
+      "kind": "EC",
+      "buyer": "Sim Lian Land Pte Ltd and Sim Lian Development Pte Ltd",
+      "gfa": 70001,
+      "amount": 543280000.0,
+      "bids": 9,
+      "parcel": "Tampines E13",
+      "project": "Aurelle of Tampines",
+      "sale": {
+        "id": 1985,
+        "count": 543,
+        "start": "2025-03-01",
+        "end": "2026-03-01",
+        "psf": 1767
+      },
+      "nextBid": 536600000.0
+    },
+    {
+      "date": "2023-09-18",
+      "site": "Champions Way",
+      "area": "Woodlands",
+      "kind": "Residential",
+      "buyer": "CDL Stellar Pte. Ltd.",
+      "gfa": 30309,
+      "amount": 294889000,
+      "bids": 6,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2023-09-18",
+      "site": "Lentor Central",
+      "area": "Ang Mo Kio",
+      "kind": "Residential",
+      "buyer": "Intrepid Investments Pte. Ltd., GuocoLand (Singapore) Pte. Ltd. and CSC Land Group (Singapore) Pte. Ltd.",
+      "gfa": 41169,
+      "amount": 435166426,
+      "bids": 2,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2023-09-11",
+      "site": "Plantation Close",
+      "area": "Tengah",
+      "kind": "EC",
+      "buyer": "Hoi Hup Realty Pte Ltd and Sunway Developments Pte. Ltd.",
+      "gfa": 46036,
+      "amount": 348500000.0,
+      "bids": 9,
+      "parcel": "Tengah E2",
+      "project": "Novo Place",
+      "sale": {
+        "id": 3820,
+        "count": 414,
+        "start": "2024-11-01",
+        "end": "2026-04-01",
+        "psf": 1650
+      },
+      "nextBid": 328300000.0
+    },
+    {
+      "date": "2023-08-10",
+      "site": "Jalan Tembusu",
+      "area": "Marine Parade",
+      "kind": "Residential",
+      "buyer": "Sim Lian Land Pte Ltd and Sim Lian Development Pte Ltd",
+      "gfa": 72003,
+      "amount": 828800000,
+      "bids": 2,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2023-07-11",
+      "site": "Marina Gardens Lane",
+      "area": "Marina South",
+      "kind": "Mixed",
+      "buyer": "Kingsford Huray Development Pte. Ltd., Obsidian Development Pte. Ltd. and Polarix Cultural & Science Park Investment Private Limited",
+      "gfa": 68573,
+      "amount": 1034480000,
+      "bids": 4,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2023-04-13",
+      "site": "Lentor Gardens",
+      "area": "Ang Mo Kio",
+      "kind": "Residential",
+      "buyer": "GuocoLand (Singapore) Pte. Ltd. and Intrepid Investments Pte. Ltd.",
+      "gfa": 45921,
+      "amount": 486800222,
+      "bids": 1,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2022-11-15",
+      "site": "Bukit Timah Link",
+      "area": "Bukit Timah",
+      "kind": "Residential",
+      "buyer": "Bukit One Pte. Ltd.",
+      "gfa": 13834,
+      "amount": 200001888,
+      "bids": 5,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2022-11-15",
+      "site": "Hillview Rise",
+      "area": "Bukit Batok",
+      "kind": "Residential",
+      "buyer": "Far East Civil Engineering (Pte.) Limited and Sekisui House, Ltd.",
+      "gfa": 29107,
+      "amount": 320777000,
+      "bids": 4,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2022-09-28",
+      "site": "Bukit Batok West Avenue 5",
+      "area": "Bukit Batok",
+      "kind": "EC",
+      "buyer": "CDL Zenith Pte. Ltd.",
+      "gfa": 49872,
+      "amount": 336068000.0,
+      "bids": 4,
+      "parcel": "Bukit Batok E12",
+      "project": "Lumina Grand",
+      "sale": {
+        "id": 3747,
+        "count": 455,
+        "start": "2024-01-01",
+        "end": "2026-06-01",
+        "psf": 1518
+      },
+      "nextBid": 335508000.0
+    },
+    {
+      "date": "2022-09-19",
+      "site": "Lentor Hills Road (Parcel B)",
+      "area": "Ang Mo Kio",
+      "kind": "Residential",
+      "buyer": "TID Residential Pte. Ltd.",
+      "gfa": 22720,
+      "amount": 276360000,
+      "bids": 2,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2022-09-19",
+      "site": "Lentor Central",
+      "area": "Ang Mo Kio",
+      "kind": "Residential",
+      "buyer": "Forsea Residence Pte. Ltd., Soilbuild GroupHoldings Ltd. and UED Alpha Pte. Ltd.",
+      "gfa": 40333,
+      "amount": 481028300,
+      "bids": 3,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2022-06-14",
+      "site": "Dunman Road",
+      "area": "Marine Parade",
+      "kind": "Residential",
+      "buyer": "Sing-Haiyi Jade Pte. Ltd.",
+      "gfa": 88321,
+      "amount": 1283888998,
+      "bids": 2,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2022-06-14",
+      "site": "Pine Grove (Parcel A)",
+      "area": "Bukit Timah",
+      "kind": "Residential",
+      "buyer": "United Venture Development (No. 5) Pte. Ltd.",
+      "gfa": 47323,
+      "amount": 671500800,
+      "bids": 5,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2022-03-22",
+      "site": "Bukit Batok West Avenue 8",
+      "area": "Bukit Batok",
+      "kind": "EC",
+      "buyer": "CNQC-OS (2) Pte. Ltd. and SNC Realty Pte. Ltd.",
+      "gfa": 37348,
+      "amount": 266000000.0,
+      "bids": 9,
+      "parcel": "Bukit Batok E11",
+      "project": "Altura",
+      "sale": {
+        "id": 3565,
+        "count": 282,
+        "start": "2023-08-01",
+        "end": "2026-09-01",
+        "psf": 1482
+      },
+      "nextBid": 253888000.0
+    },
+    {
+      "date": "2022-03-11",
+      "site": "Dairy Farm Walk",
+      "area": "Bukit Panjang",
+      "kind": "Residential",
+      "buyer": "Sim Lian Land Pte Ltd and Sim Lian Development Pte Ltd",
+      "gfa": 32893,
+      "amount": 347001000,
+      "bids": 7,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2022-01-26",
+      "site": "Jalan Tembusu",
+      "area": "Marine Parade",
+      "kind": "Residential",
+      "buyer": "CDL Triton Pte. Ltd.",
+      "gfa": 54789,
+      "amount": 768000000,
+      "bids": 8,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2022-01-26",
+      "site": "Lentor Hills Road (Parcel A)",
+      "area": "Ang Mo Kio",
+      "kind": "Residential",
+      "buyer": "Intrepid Investments Pte. Ltd., GuocoLand (Singapore) Pte. Ltd. and TID Residential Pte. Ltd.",
+      "gfa": 51411,
+      "amount": 586591288,
+      "bids": 4,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2021-10-11",
+      "site": "Slim Barracks Rise (Parcel A)",
+      "area": "Queenstown",
+      "kind": "Mixed",
+      "buyer": "EL Development Pte Ltd",
+      "gfa": 23872,
+      "amount": 320100000,
+      "bids": 10,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2021-10-11",
+      "site": "Slim Barracks Rise (Parcel B)",
+      "area": "Queenstown",
+      "kind": "Mixed",
+      "buyer": "Gao Xiuhua",
+      "gfa": 12467,
+      "amount": 162388000,
+      "bids": 10,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2021-08-30",
+      "site": "Jalan Anak Bukit",
+      "area": "Bukit Timah",
+      "kind": "Mixed",
+      "buyer": "FE Landmark Pte. Ltd., FEC Residences Trustee Pte. Ltd. (in its capacity as Trustee-Manager of FEC Residences Trust) and FEC Retail Trustee Pte. Ltd. (in its capacity as Trustee-Manager of FEC Retail Trust)",
+      "gfa": 96555,
+      "amount": 1028333333,
+      "bids": 5,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2021-08-03",
+      "site": "Tampines Street 62 (Parcel A)",
+      "area": "Tampines",
+      "kind": "EC",
+      "buyer": "QJ-OS Pte. Ltd. and Santarli Realty Pte. Ltd.",
+      "gfa": 59498,
+      "amount": 422000000.0,
+      "bids": 9,
+      "parcel": "Tampines E12",
+      "project": "Tenet",
+      "sale": {
+        "id": 2449,
+        "count": 436,
+        "start": "2022-12-01",
+        "end": "2026-04-01",
+        "psf": 1386
+      },
+      "nextBid": 416283400.0
+    },
+    {
+      "date": "2021-07-29",
+      "site": "Lentor Central",
+      "area": "Ang Mo Kio",
+      "kind": "Mixed",
+      "buyer": "GLL D Pte. Ltd.",
+      "gfa": 60480,
+      "amount": 784113000,
+      "bids": 9,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2021-06-03",
+      "site": "Tengah Garden Walk",
+      "area": "Tengah",
+      "kind": "EC",
+      "buyer": "Taurus Properties SG Pte. Ltd.",
+      "gfa": 61659,
+      "amount": 400318000.0,
+      "bids": 7,
+      "parcel": "Tengah E1",
+      "project": "Copen Grand",
+      "sale": {
+        "id": 3574,
+        "count": 474,
+        "start": "2022-10-01",
+        "end": "2026-01-01",
+        "psf": 1340
+      },
+      "nextBid": 400199999.0
+    },
+    {
+      "date": "2021-06-02",
+      "site": "Ang Mo Kio Avenue 1",
+      "area": "Ang Mo Kio",
+      "kind": "Residential",
+      "buyer": "United Venture Development (2021) Pte. Ltd.",
+      "gfa": 31699,
+      "amount": 381381000,
+      "bids": 15,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2021-05-05",
+      "site": "Northumberland Road",
+      "area": "Kallang",
+      "kind": "Mixed",
+      "buyer": "Maximus Residential SG Pte. Ltd. and Maximus Commercial SG Pte. Ltd.",
+      "gfa": 36679,
+      "amount": 445888000,
+      "bids": 10,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2020-11-20",
+      "site": "Yishun Avenue 9",
+      "area": "Yishun",
+      "kind": "EC",
+      "buyer": "Sing Holdings Limited",
+      "gfa": 60240,
+      "amount": 373500000.0,
+      "bids": 7,
+      "parcel": "Yishun E10",
+      "project": "North Gaia",
+      "sale": {
+        "id": 3545,
+        "count": 597,
+        "start": "2022-04-01",
+        "end": "2025-07-01",
+        "psf": 1310
+      },
+      "nextBid": 342888000.0
+    },
+    {
+      "date": "2020-11-13",
+      "site": "Tanah Merah Kechil Link",
+      "area": "Bedok",
+      "kind": "Mixed",
+      "buyer": "MCC Land (Singapore) Pte. Ltd.",
+      "gfa": 24864,
+      "amount": 248990000,
+      "bids": 15,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2020-03-11",
+      "site": "Fernvale Lane",
+      "area": "Sengkang",
+      "kind": "EC",
+      "buyer": "FCL Lodge Pte. Ltd.",
+      "gfa": 47964,
+      "amount": 286538000.0,
+      "bids": 7,
+      "parcel": "Sengkang E14",
+      "project": "Parc Greenwich",
+      "sale": {
+        "id": 3585,
+        "count": 428,
+        "start": "2021-09-01",
+        "end": "2024-09-01",
+        "psf": 1235
+      },
+      "nextBid": 285100000.0
+    },
+    {
+      "date": "2020-03-09",
+      "site": "Canberra Drive (Parcel A)",
+      "area": "Sembawang",
+      "kind": "Residential",
+      "buyer": "Oasis Development Pte. Ltd.",
+      "gfa": 18642,
+      "amount": 129196000,
+      "bids": 5,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2020-03-09",
+      "site": "Canberra Drive (Parcel B)",
+      "area": "Sembawang",
+      "kind": "Residential",
+      "buyer": "United Venture Development (2020) Pte. Ltd.",
+      "gfa": 38593,
+      "amount": 270200000,
+      "bids": 4,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2020-01-14",
+      "site": "Irwell Bank Road",
+      "area": "River Valley",
+      "kind": "Residential",
+      "buyer": "CDL Perseus Pte. Ltd.",
+      "gfa": 35803,
+      "amount": 583888000,
+      "bids": 7,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    },
+    {
+      "date": "2020-01-14",
+      "site": "Jalan Bunga Rampai",
+      "area": "Toa Payoh",
+      "kind": "Residential",
+      "buyer": "Wee Hur Development Pte Ltd",
+      "gfa": 9800,
+      "amount": 93390000,
+      "bids": 9,
+      "parcel": "",
+      "project": "",
+      "sale": null,
+      "nextBid": null
+    }
+  ],
+  "pipeline": [
+    {
+      "site": "Plymouth Avenue/Dunearn Road",
+      "units": 250,
+      "month": "Jan-2027",
+      "agency": "URA",
+      "ha": "1.14",
+      "plot": "2.1"
+    },
+    {
+      "site": "Serangoon North View",
+      "units": 235,
+      "month": "Jan-2027",
+      "agency": "URA",
+      "ha": "0.80",
+      "plot": "2.5"
+    },
+    {
+      "site": "Kitchener Link",
+      "units": 145,
+      "month": "Feb-2027",
+      "agency": "URA",
+      "ha": "0.42",
+      "plot": "3.0"
+    },
+    {
+      "site": "Morrison Lane",
+      "units": 205,
+      "month": "Feb-2027",
+      "agency": "URA",
+      "ha": "0.66",
+      "plot": "2.8"
+    },
+    {
+      "site": "Chuan Grove",
+      "units": 930,
+      "month": "Mar-2027",
+      "agency": "URA",
+      "ha": "3.16",
+      "plot": "2.5"
+    },
+    {
+      "site": "Slim Barracks Rise",
+      "units": 545,
+      "month": "Mar-2027",
+      "agency": "URA",
+      "ha": "0.85",
+      "plot": "5.5"
+    },
+    {
+      "site": "Cross Street",
+      "units": 315,
+      "month": "Mar-2027",
+      "agency": "URA",
+      "ha": "0.23",
+      "plot": "6.3"
+    },
+    {
+      "site": "Jalan Tembusu",
+      "units": 615,
+      "month": "Apr-2027",
+      "agency": "URA",
+      "ha": "1.50",
+      "plot": "3.5"
+    },
+    {
+      "site": "Upper Changi Link (EC)",
+      "units": 650,
+      "month": "Jun-2027",
+      "agency": "HDB",
+      "ha": "1.88",
+      "plot": "3.5"
+    },
+    {
+      "site": "Brickland Close",
+      "units": 870,
+      "month": "Jun-2027",
+      "agency": "URA",
+      "ha": "2.33",
+      "plot": "4.0"
+    }
+  ],
+  "towns": [
+    {
+      "town": "Ang Mo Kio",
+      "room": 2,
+      "resale": null,
+      "rent": null
+    },
+    {
+      "town": "Ang Mo Kio",
+      "room": 3,
+      "resale": 415000,
+      "rent": 2800
+    },
+    {
+      "town": "Ang Mo Kio",
+      "room": 4,
+      "resale": 620000,
+      "rent": 3400
+    },
+    {
+      "town": "Ang Mo Kio",
+      "room": 5,
+      "resale": 995000,
+      "rent": 3800
+    },
+    {
+      "town": "Bedok",
+      "room": 2,
+      "resale": null,
+      "rent": null
+    },
+    {
+      "town": "Bedok",
+      "room": 3,
+      "resale": 405000,
+      "rent": 2800
+    },
+    {
+      "town": "Bedok",
+      "room": 4,
+      "resale": 608500,
+      "rent": 3400
+    },
+    {
+      "town": "Bedok",
+      "room": 5,
+      "resale": 752500,
+      "rent": 3700
+    },
+    {
+      "town": "Bishan",
+      "room": 2,
+      "resale": null,
+      "rent": null
+    },
+    {
+      "town": "Bishan",
+      "room": 3,
+      "resale": null,
+      "rent": 3000
+    },
+    {
+      "town": "Bishan",
+      "room": 4,
+      "resale": 750000,
+      "rent": 3700
+    },
+    {
+      "town": "Bishan",
+      "room": 5,
+      "resale": 969000,
+      "rent": 4100
+    },
+    {
+      "town": "Bukit Batok",
+      "room": 2,
+      "resale": 375000,
+      "rent": 2500
+    },
+    {
+      "town": "Bukit Batok",
+      "room": 3,
+      "resale": 409000,
+      "rent": 2730
+    },
+    {
+      "town": "Bukit Batok",
+      "room": 4,
+      "resale": 603900,
+      "rent": 3400
+    },
+    {
+      "town": "Bukit Batok",
+      "room": 5,
+      "resale": 803500,
+      "rent": 3700
+    },
+    {
+      "town": "Bukit Merah",
+      "room": 2,
+      "resale": null,
+      "rent": 2650
+    },
+    {
+      "town": "Bukit Merah",
+      "room": 3,
+      "resale": 431500,
+      "rent": 3000
+    },
+    {
+      "town": "Bukit Merah",
+      "room": 4,
+      "resale": 934000,
+      "rent": 4000
+    },
+    {
+      "town": "Bukit Merah",
+      "room": 5,
+      "resale": 986900,
+      "rent": 4500
+    },
+    {
+      "town": "Bukit Panjang",
+      "room": 2,
+      "resale": null,
+      "rent": null
+    },
+    {
+      "town": "Bukit Panjang",
+      "room": 3,
+      "resale": 465000,
+      "rent": 2700
+    },
+    {
+      "town": "Bukit Panjang",
+      "room": 4,
+      "resale": 575000,
+      "rent": 3000
+    },
+    {
+      "town": "Bukit Panjang",
+      "room": 5,
+      "resale": 686000,
+      "rent": 3300
+    },
+    {
+      "town": "Bukit Timah",
+      "room": 2,
+      "resale": null,
+      "rent": null
+    },
+    {
+      "town": "Bukit Timah",
+      "room": 3,
+      "resale": null,
+      "rent": null
+    },
+    {
+      "town": "Bukit Timah",
+      "room": 4,
+      "resale": null,
+      "rent": null
+    },
+    {
+      "town": "Bukit Timah",
+      "room": 5,
+      "resale": null,
+      "rent": null
+    },
+    {
+      "town": "Central Area",
+      "room": 2,
+      "resale": null,
+      "rent": null
+    },
+    {
+      "town": "Central Area",
+      "room": 3,
+      "resale": null,
+      "rent": 3300
+    },
+    {
+      "town": "Central Area",
+      "room": 4,
+      "resale": 830000,
+      "rent": 4800
+    },
+    {
+      "town": "Central Area",
+      "room": 5,
+      "resale": null,
+      "rent": null
+    },
+    {
+      "town": "Choa Chu Kang",
+      "room": 2,
+      "resale": null,
+      "rent": null
+    },
+    {
+      "town": "Choa Chu Kang",
+      "room": 3,
+      "resale": 417500,
+      "rent": 2700
+    },
+    {
+      "town": "Choa Chu Kang",
+      "room": 4,
+      "resale": 550000,
+      "rent": 3100
+    },
+    {
+      "town": "Choa Chu Kang",
+      "room": 5,
+      "resale": 657500,
+      "rent": 3300
+    },
+    {
+      "town": "Clementi",
+      "room": 2,
+      "resale": null,
+      "rent": null
+    },
+    {
+      "town": "Clementi",
+      "room": 3,
+      "resale": 440000,
+      "rent": 3100
+    },
+    {
+      "town": "Clementi",
+      "room": 4,
+      "resale": 915000,
+      "rent": 4100
+    },
+    {
+      "town": "Clementi",
+      "room": 5,
+      "resale": null,
+      "rent": 4200
+    },
+    {
+      "town": "Geylang",
+      "room": 2,
+      "resale": null,
+      "rent": null
+    },
+    {
+      "town": "Geylang",
+      "room": 3,
+      "resale": 387500,
+      "rent": 2900
+    },
+    {
+      "town": "Geylang",
+      "room": 4,
+      "resale": 767500,
+      "rent": 3800
+    },
+    {
+      "town": "Geylang",
+      "room": 5,
+      "resale": null,
+      "rent": null
+    },
+    {
+      "town": "Hougang",
+      "room": 2,
+      "resale": null,
+      "rent": null
+    },
+    {
+      "town": "Hougang",
+      "room": 3,
+      "resale": 450000,
+      "rent": 2700
+    },
+    {
+      "town": "Hougang",
+      "room": 4,
+      "resale": 613000,
+      "rent": 3230
+    },
+    {
+      "town": "Hougang",
+      "room": 5,
+      "resale": 809000,
+      "rent": 3430
+    },
+    {
+      "town": "Jurong East",
+      "room": 2,
+      "resale": null,
+      "rent": null
+    },
+    {
+      "town": "Jurong East",
+      "room": 3,
+      "resale": 396800,
+      "rent": 2850
+    },
+    {
+      "town": "Jurong East",
+      "room": 4,
+      "resale": 540900,
+      "rent": 3500
+    },
+    {
+      "town": "Jurong East",
+      "room": 5,
+      "resale": 718000,
+      "rent": 3900
+    },
+    {
+      "town": "Jurong West",
+      "room": 2,
+      "resale": null,
+      "rent": null
+    },
+    {
+      "town": "Jurong West",
+      "room": 3,
+      "resale": 375000,
+      "rent": 2700
+    },
+    {
+      "town": "Jurong West",
+      "room": 4,
+      "resale": 538000,
+      "rent": 3600
+    },
+    {
+      "town": "Jurong West",
+      "room": 5,
+      "resale": 630000,
+      "rent": 3900
+    },
+    {
+      "town": "Kallang/Whampoa",
+      "room": 2,
+      "resale": null,
+      "rent": null
+    },
+    {
+      "town": "Kallang/Whampoa",
+      "room": 3,
+      "resale": 425500,
+      "rent": 3000
+    },
+    {
+      "town": "Kallang/Whampoa",
+      "room": 4,
+      "resale": 878000,
+      "rent": 3800
+    },
+    {
+      "town": "Kallang/Whampoa",
+      "room": 5,
+      "resale": 955000,
+      "rent": 4000
+    },
+    {
+      "town": "Marine Parade",
+      "room": 2,
+      "resale": null,
+      "rent": null
+    },
+    {
+      "town": "Marine Parade",
+      "room": 3,
+      "resale": null,
+      "rent": 3000
+    },
+    {
+      "town": "Marine Parade",
+      "room": 4,
+      "resale": null,
+      "rent": 3500
+    },
+    {
+      "town": "Marine Parade",
+      "room": 5,
+      "resale": null,
+      "rent": null
+    },
+    {
+      "town": "Pasir Ris",
+      "room": 2,
+      "resale": null,
+      "rent": null
+    },
+    {
+      "town": "Pasir Ris",
+      "room": 3,
+      "resale": null,
+      "rent": null
+    },
+    {
+      "town": "Pasir Ris",
+      "room": 4,
+      "resale": 629000,
+      "rent": 3400
+    },
+    {
+      "town": "Pasir Ris",
+      "room": 5,
+      "resale": 735000,
+      "rent": 3600
+    },
+    {
+      "town": "Punggol",
+      "room": 2,
+      "resale": 395000,
+      "rent": 2350
+    },
+    {
+      "town": "Punggol",
+      "room": 3,
+      "resale": 540000,
+      "rent": 2900
+    },
+    {
+      "town": "Punggol",
+      "room": 4,
+      "resale": 680000,
+      "rent": 3250
+    },
+    {
+      "town": "Punggol",
+      "room": 5,
+      "resale": 795000,
+      "rent": 3300
+    },
+    {
+      "town": "Queenstown",
+      "room": 2,
+      "resale": null,
+      "rent": null
+    },
+    {
+      "town": "Queenstown",
+      "room": 3,
+      "resale": 491500,
+      "rent": 3100
+    },
+    {
+      "town": "Queenstown",
+      "room": 4,
+      "resale": 1065000,
+      "rent": 4300
+    },
+    {
+      "town": "Queenstown",
+      "room": 5,
+      "resale": null,
+      "rent": 4500
+    },
+    {
+      "town": "Sembawang",
+      "room": 2,
+      "resale": null,
+      "rent": 2350
+    },
+    {
+      "town": "Sembawang",
+      "room": 3,
+      "resale": 508500,
+      "rent": null
+    },
+    {
+      "town": "Sembawang",
+      "room": 4,
+      "resale": 605000,
+      "rent": 3200
+    },
+    {
+      "town": "Sembawang",
+      "room": 5,
+      "resale": 634000,
+      "rent": 3300
+    },
+    {
+      "town": "Sengkang",
+      "room": 2,
+      "resale": 380000,
+      "rent": 2280
+    },
+    {
+      "town": "Sengkang",
+      "room": 3,
+      "resale": 540000,
+      "rent": 2880
+    },
+    {
+      "town": "Sengkang",
+      "room": 4,
+      "resale": 635000,
+      "rent": 3200
+    },
+    {
+      "town": "Sengkang",
+      "room": 5,
+      "resale": 690000,
+      "rent": 3300
+    },
+    {
+      "town": "Serangoon",
+      "room": 2,
+      "resale": null,
+      "rent": null
+    },
+    {
+      "town": "Serangoon",
+      "room": 3,
+      "resale": 475000,
+      "rent": 2800
+    },
+    {
+      "town": "Serangoon",
+      "room": 4,
+      "resale": 663900,
+      "rent": 3500
+    },
+    {
+      "town": "Serangoon",
+      "room": 5,
+      "resale": 841500,
+      "rent": 3800
+    },
+    {
+      "town": "Tampines",
+      "room": 2,
+      "resale": null,
+      "rent": null
+    },
+    {
+      "town": "Tampines",
+      "room": 3,
+      "resale": 495000,
+      "rent": 2900
+    },
+    {
+      "town": "Tampines",
+      "room": 4,
+      "resale": 670000,
+      "rent": 3500
+    },
+    {
+      "town": "Tampines",
+      "room": 5,
+      "resale": 794400,
+      "rent": 3800
+    },
+    {
+      "town": "Toa Payoh",
+      "room": 2,
+      "resale": null,
+      "rent": null
+    },
+    {
+      "town": "Toa Payoh",
+      "room": 3,
+      "resale": 363500,
+      "rent": 3000
+    },
+    {
+      "town": "Toa Payoh",
+      "room": 4,
+      "resale": 1023500,
+      "rent": 3850
+    },
+    {
+      "town": "Toa Payoh",
+      "room": 5,
+      "resale": null,
+      "rent": 4000
+    },
+    {
+      "town": "Woodlands",
+      "room": 2,
+      "resale": null,
+      "rent": null
+    },
+    {
+      "town": "Woodlands",
+      "room": 3,
+      "resale": 387500,
+      "rent": 2600
+    },
+    {
+      "town": "Woodlands",
+      "room": 4,
+      "resale": 545000,
+      "rent": 3100
+    },
+    {
+      "town": "Woodlands",
+      "room": 5,
+      "resale": 650000,
+      "rent": 3400
+    },
+    {
+      "town": "Yishun",
+      "room": 2,
+      "resale": null,
+      "rent": 2300
+    },
+    {
+      "town": "Yishun",
+      "room": 3,
+      "resale": 435000,
+      "rent": 2700
+    },
+    {
+      "town": "Yishun",
+      "room": 4,
+      "resale": 550000,
+      "rent": 3100
+    },
+    {
+      "town": "Yishun",
+      "room": 5,
+      "resale": 678000,
+      "rent": 3380
+    }
+  ],
+  "bto": [
+    {
+      "launch": "feb",
+      "town": "Sembawang",
+      "name": "Sembawang Voyage",
+      "kind": "Standard",
+      "wait": "44",
+      "room": 2,
+      "size": "40",
+      "type": "2-room Flexi",
+      "low": 150000,
+      "high": 187000,
+      "units": 81
+    },
+    {
+      "launch": "feb",
+      "town": "Sembawang",
+      "name": "Sembawang Voyage",
+      "kind": "Standard",
+      "wait": "44",
+      "room": 2,
+      "size": "48",
+      "type": "2-room Flexi",
+      "low": 175000,
+      "high": 228000,
+      "units": 210
+    },
+    {
+      "launch": "feb",
+      "town": "Sembawang",
+      "name": "Sembawang Voyage",
+      "kind": "Standard",
+      "wait": "44",
+      "room": 4,
+      "size": "93",
+      "type": "4-room",
+      "low": 304000,
+      "high": 422000,
+      "units": 454
+    },
+    {
+      "launch": "feb",
+      "town": "Sembawang",
+      "name": "Sembawang Voyage",
+      "kind": "Standard",
+      "wait": "44",
+      "room": 5,
+      "size": "113",
+      "type": "5-room",
+      "low": 439000,
+      "high": 582000,
+      "units": 428
+    },
+    {
+      "launch": "feb",
+      "town": "Sembawang",
+      "name": "Sembawang Deck",
+      "kind": "Standard",
+      "wait": "33",
+      "room": 2,
+      "size": "40",
+      "type": "2-room Flexi",
+      "low": 158000,
+      "high": 190000,
+      "units": 42
+    },
+    {
+      "launch": "feb",
+      "town": "Sembawang",
+      "name": "Sembawang Deck",
+      "kind": "Standard",
+      "wait": "33",
+      "room": 2,
+      "size": "48",
+      "type": "2-room Flexi",
+      "low": 175000,
+      "high": 237000,
+      "units": 146
+    },
+    {
+      "launch": "feb",
+      "town": "Sembawang",
+      "name": "Sembawang Deck",
+      "kind": "Standard",
+      "wait": "33",
+      "room": 3,
+      "size": "69",
+      "type": "3-room",
+      "low": 261000,
+      "high": 343000,
+      "units": 84
+    },
+    {
+      "launch": "feb",
+      "town": "Sembawang",
+      "name": "Sembawang Deck",
+      "kind": "Standard",
+      "wait": "33",
+      "room": 4,
+      "size": "93",
+      "type": "4-room",
+      "low": 338000,
+      "high": 426000,
+      "units": 271
+    },
+    {
+      "launch": "feb",
+      "town": "Sembawang",
+      "name": "Sembawang Deck",
+      "kind": "Standard",
+      "wait": "33",
+      "room": 5,
+      "size": "113",
+      "type": "5-room",
+      "low": 479000,
+      "high": 585000,
+      "units": 234
+    },
+    {
+      "launch": "feb",
+      "town": "Tampines",
+      "name": "Tampines Bliss",
+      "kind": "Standard",
+      "wait": "23",
+      "room": 3,
+      "size": "69",
+      "type": "3-room",
+      "low": 363000,
+      "high": 444000,
+      "units": 80
+    },
+    {
+      "launch": "feb",
+      "town": "Tampines",
+      "name": "Tampines Bliss",
+      "kind": "Standard",
+      "wait": "23",
+      "room": 4,
+      "size": "94",
+      "type": "4-room",
+      "low": 481000,
+      "high": 600000,
+      "units": 204
+    },
+    {
+      "launch": "feb",
+      "town": "Tampines",
+      "name": "Tampines Nova",
+      "kind": "Plus",
+      "wait": "32",
+      "room": 2,
+      "size": "40",
+      "type": "2-room Flexi",
+      "low": 197000,
+      "high": 235000,
+      "units": 24
+    },
+    {
+      "launch": "feb",
+      "town": "Tampines",
+      "name": "Tampines Nova",
+      "kind": "Plus",
+      "wait": "32",
+      "room": 2,
+      "size": "48",
+      "type": "2-room Flexi",
+      "low": 214000,
+      "high": 292000,
+      "units": 98
+    },
+    {
+      "launch": "feb",
+      "town": "Tampines",
+      "name": "Tampines Nova",
+      "kind": "Plus",
+      "wait": "32",
+      "room": 4,
+      "size": "93",
+      "type": "4-room",
+      "low": 459000,
+      "high": 602000,
+      "units": 133
+    },
+    {
+      "launch": "feb",
+      "town": "Toa Payoh",
+      "name": "Kim Keat Crest",
+      "kind": "Plus",
+      "wait": "37",
+      "room": 2,
+      "size": "40",
+      "type": "2-room Flexi",
+      "low": 203000,
+      "high": 253000,
+      "units": 58
+    },
+    {
+      "launch": "feb",
+      "town": "Toa Payoh",
+      "name": "Kim Keat Crest",
+      "kind": "Plus",
+      "wait": "37",
+      "room": 2,
+      "size": "48",
+      "type": "2-room Flexi",
+      "low": 229000,
+      "high": 304000,
+      "units": 219
+    },
+    {
+      "launch": "feb",
+      "town": "Toa Payoh",
+      "name": "Kim Keat Crest",
+      "kind": "Plus",
+      "wait": "37",
+      "room": 3,
+      "size": "67",
+      "type": "3-room",
+      "low": 356000,
+      "high": 450000,
+      "units": 87
+    },
+    {
+      "launch": "feb",
+      "town": "Toa Payoh",
+      "name": "Kim Keat Crest",
+      "kind": "Plus",
+      "wait": "37",
+      "room": 4,
+      "size": "89",
+      "type": "4-room",
+      "low": 455000,
+      "high": 624000,
+      "units": 787
+    },
+    {
+      "launch": "feb",
+      "town": "Bukit Merah",
+      "name": "Redhill Peaks",
+      "kind": "Prime",
+      "wait": "55",
+      "room": 2,
+      "size": "40",
+      "type": "2-room Flexi",
+      "low": 215000,
+      "high": 295000,
+      "units": 92
+    },
+    {
+      "launch": "feb",
+      "town": "Bukit Merah",
+      "name": "Redhill Peaks",
+      "kind": "Prime",
+      "wait": "55",
+      "room": 2,
+      "size": "49",
+      "type": "2-room Flexi",
+      "low": 257000,
+      "high": 373000,
+      "units": 276
+    },
+    {
+      "launch": "feb",
+      "town": "Bukit Merah",
+      "name": "Redhill Peaks",
+      "kind": "Prime",
+      "wait": "55",
+      "room": 3,
+      "size": "67",
+      "type": "3-room",
+      "low": 385000,
+      "high": 537000,
+      "units": 91
+    },
+    {
+      "launch": "feb",
+      "town": "Bukit Merah",
+      "name": "Redhill Peaks",
+      "kind": "Prime",
+      "wait": "55",
+      "room": 4,
+      "size": "90",
+      "type": "4-room",
+      "low": 563000,
+      "high": 783000,
+      "units": 593
+    },
+    {
+      "launch": "june",
+      "town": "Sembawang",
+      "name": "Sembawang Portico",
+      "kind": "Standard",
+      "wait": "31",
+      "room": 2,
+      "size": "40",
+      "type": "2-room Flexi",
+      "low": 142000,
+      "high": 184000,
+      "units": 50
+    },
+    {
+      "launch": "june",
+      "town": "Sembawang",
+      "name": "Sembawang Portico",
+      "kind": "Standard",
+      "wait": "31",
+      "room": 2,
+      "size": "48",
+      "type": "2-room Flexi",
+      "low": 157000,
+      "high": 225000,
+      "units": 150
+    },
+    {
+      "launch": "june",
+      "town": "Sembawang",
+      "name": "Sembawang Portico",
+      "kind": "Standard",
+      "wait": "31",
+      "room": 3,
+      "size": "69",
+      "type": "3-room",
+      "low": 250000,
+      "high": 344000,
+      "units": 100
+    },
+    {
+      "launch": "june",
+      "town": "Sembawang",
+      "name": "Sembawang Portico",
+      "kind": "Standard",
+      "wait": "31",
+      "room": 4,
+      "size": "93",
+      "type": "4-room",
+      "low": 320000,
+      "high": 437000,
+      "units": 300
+    },
+    {
+      "launch": "june",
+      "town": "Sembawang",
+      "name": "Sembawang Portico",
+      "kind": "Standard",
+      "wait": "31",
+      "room": 5,
+      "size": "113",
+      "type": "5-room",
+      "low": 465000,
+      "high": 579000,
+      "units": 275
+    },
+    {
+      "launch": "june",
+      "town": "Sembawang",
+      "name": "Sembawang Brook",
+      "kind": "Standard",
+      "wait": "33",
+      "room": 2,
+      "size": "40",
+      "type": "2-room Flexi",
+      "low": 139000,
+      "high": 187000,
+      "units": 58
+    },
+    {
+      "launch": "june",
+      "town": "Sembawang",
+      "name": "Sembawang Brook",
+      "kind": "Standard",
+      "wait": "33",
+      "room": 2,
+      "size": "48",
+      "type": "2-room Flexi",
+      "low": 164000,
+      "high": 218000,
+      "units": 203
+    },
+    {
+      "launch": "june",
+      "town": "Sembawang",
+      "name": "Sembawang Brook",
+      "kind": "Standard",
+      "wait": "33",
+      "room": 3,
+      "size": "69",
+      "type": "3-room",
+      "low": 257000,
+      "high": 333000,
+      "units": 87
+    },
+    {
+      "launch": "june",
+      "town": "Sembawang",
+      "name": "Sembawang Brook",
+      "kind": "Standard",
+      "wait": "33",
+      "room": 4,
+      "size": "93",
+      "type": "4-room",
+      "low": 302000,
+      "high": 428000,
+      "units": 464
+    },
+    {
+      "launch": "june",
+      "town": "Sembawang",
+      "name": "Sembawang Brook",
+      "kind": "Standard",
+      "wait": "33",
+      "room": 5,
+      "size": "113",
+      "type": "5-room",
+      "low": 420000,
+      "high": 571000,
+      "units": 319
+    },
+    {
+      "launch": "june",
+      "town": "Woodlands",
+      "name": "Woodgrove Acres",
+      "kind": "Standard",
+      "wait": "42",
+      "room": 2,
+      "size": "40",
+      "type": "2-room Flexi",
+      "low": 137000,
+      "high": 170000,
+      "units": 31
+    },
+    {
+      "launch": "june",
+      "town": "Woodlands",
+      "name": "Woodgrove Acres",
+      "kind": "Standard",
+      "wait": "42",
+      "room": 2,
+      "size": "48",
+      "type": "2-room Flexi",
+      "low": 164000,
+      "high": 211000,
+      "units": 126
+    },
+    {
+      "launch": "june",
+      "town": "Woodlands",
+      "name": "Woodgrove Acres",
+      "kind": "Standard",
+      "wait": "42",
+      "room": 3,
+      "size": "69",
+      "type": "3-room",
+      "low": 260000,
+      "high": 325000,
+      "units": 80
+    },
+    {
+      "launch": "june",
+      "town": "Woodlands",
+      "name": "Woodgrove Acres",
+      "kind": "Standard",
+      "wait": "42",
+      "room": 4,
+      "size": "93",
+      "type": "4-room",
+      "low": 353000,
+      "high": 437000,
+      "units": 162
+    },
+    {
+      "launch": "june",
+      "town": "Woodlands",
+      "name": "Woodgrove Acres",
+      "kind": "Standard",
+      "wait": "42",
+      "room": 5,
+      "size": "113",
+      "type": "5-room",
+      "low": 472000,
+      "high": 582000,
+      "units": 257
+    },
+    {
+      "launch": "june",
+      "town": "Ang Mo Kio",
+      "name": "Kebun Baru Ridge",
+      "kind": "Plus",
+      "wait": "37",
+      "room": 3,
+      "size": "66",
+      "type": "3-room",
+      "low": 380000,
+      "high": 492000,
+      "units": 95
+    },
+    {
+      "launch": "june",
+      "town": "Ang Mo Kio",
+      "name": "Kebun Baru Ridge",
+      "kind": "Plus",
+      "wait": "37",
+      "room": 4,
+      "size": "89",
+      "type": "4-room",
+      "low": 543000,
+      "high": 693000,
+      "units": 390
+    },
+    {
+      "launch": "june",
+      "town": "Ang Mo Kio",
+      "name": "Kebun Baru Breeze",
+      "kind": "Plus",
+      "wait": "52",
+      "room": 2,
+      "size": "38",
+      "type": "2-room Flexi",
+      "low": 191000,
+      "high": 275000,
+      "units": 261
+    },
+    {
+      "launch": "june",
+      "town": "Ang Mo Kio",
+      "name": "Kebun Baru Breeze",
+      "kind": "Plus",
+      "wait": "52",
+      "room": 2,
+      "size": "48",
+      "type": "2-room Flexi",
+      "low": 255000,
+      "high": 349000,
+      "units": 116
+    },
+    {
+      "launch": "june",
+      "town": "Ang Mo Kio",
+      "name": "Kebun Baru Breeze",
+      "kind": "Plus",
+      "wait": "52",
+      "room": 4,
+      "size": "90",
+      "type": "4-room",
+      "low": 547000,
+      "high": 746000,
+      "units": 202
+    },
+    {
+      "launch": "june",
+      "town": "Bishan",
+      "name": "Lakeview Cascadia",
+      "kind": "Prime",
+      "wait": "51",
+      "room": 2,
+      "size": "40",
+      "type": "2-room Flexi",
+      "low": 216000,
+      "high": 287000,
+      "units": 118
+    },
+    {
+      "launch": "june",
+      "town": "Bishan",
+      "name": "Lakeview Cascadia",
+      "kind": "Prime",
+      "wait": "51",
+      "room": 2,
+      "size": "49",
+      "type": "2-room Flexi",
+      "low": 257000,
+      "high": 361000,
+      "units": 358
+    },
+    {
+      "launch": "june",
+      "town": "Bishan",
+      "name": "Lakeview Cascadia",
+      "kind": "Prime",
+      "wait": "51",
+      "room": 4,
+      "size": "90",
+      "type": "4-room",
+      "low": 534000,
+      "high": 742000,
+      "units": 745
+    },
+    {
+      "launch": "june",
+      "town": "Bukit Merah",
+      "name": "Berlayar Rise",
+      "kind": "Prime",
+      "wait": "49/54",
+      "room": 2,
+      "size": "40",
+      "type": "2-room Flexi",
+      "low": 247000,
+      "high": 341000,
+      "units": 172
+    },
+    {
+      "launch": "june",
+      "town": "Bukit Merah",
+      "name": "Berlayar Rise",
+      "kind": "Prime",
+      "wait": "49/54",
+      "room": 2,
+      "size": "48",
+      "type": "2-room Flexi",
+      "low": 296000,
+      "high": 406000,
+      "units": 644
+    },
+    {
+      "launch": "june",
+      "town": "Bukit Merah",
+      "name": "Berlayar Rise",
+      "kind": "Prime",
+      "wait": "49/54",
+      "room": 3,
+      "size": "67",
+      "type": "3-room",
+      "low": 435000,
+      "high": 591000,
+      "units": 172
+    },
+    {
+      "launch": "june",
+      "town": "Bukit Merah",
+      "name": "Berlayar Rise",
+      "kind": "Prime",
+      "wait": "49/54",
+      "room": 4,
+      "size": "90",
+      "type": "4-room",
+      "low": 592000,
+      "high": 810000,
+      "units": 988
+    },
+    {
+      "launch": "nov",
+      "town": "Sembawang",
+      "name": "Sembawang Anchor",
+      "kind": "Standard",
+      "wait": "34",
+      "room": 2,
+      "size": "40",
+      "type": "2-room Flexi",
+      "low": 156000,
+      "high": 203000,
+      "units": 92
+    },
+    {
+      "launch": "nov",
+      "town": "Sembawang",
+      "name": "Sembawang Anchor",
+      "kind": "Standard",
+      "wait": "34",
+      "room": 2,
+      "size": "48",
+      "type": "2-room Flexi",
+      "low": 178000,
+      "high": 245000,
+      "units": 241
+    },
+    {
+      "launch": "nov",
+      "town": "Sembawang",
+      "name": "Sembawang Anchor",
+      "kind": "Standard",
+      "wait": "34",
+      "room": 3,
+      "size": "69",
+      "type": "3-room",
+      "low": 274000,
+      "high": 348000,
+      "units": 96
+    },
+    {
+      "launch": "nov",
+      "town": "Sembawang",
+      "name": "Sembawang Anchor",
+      "kind": "Standard",
+      "wait": "34",
+      "room": 4,
+      "size": "93",
+      "type": "4-room",
+      "low": 312000,
+      "high": 428000,
+      "units": 464
+    },
+    {
+      "launch": "nov",
+      "town": "Sembawang",
+      "name": "Sembawang Anchor",
+      "kind": "Standard",
+      "wait": "34",
+      "room": 5,
+      "size": "113",
+      "type": "5-room",
+      "low": 479000,
+      "high": 614000,
+      "units": 417
+    },
+    {
+      "launch": "nov",
+      "town": "Tengah",
+      "name": "Plantation Dew",
+      "kind": "Standard",
+      "wait": "38",
+      "room": 2,
+      "size": "40",
+      "type": "2-room Flexi",
+      "low": 131000,
+      "high": 166000,
+      "units": 42
+    },
+    {
+      "launch": "nov",
+      "town": "Tengah",
+      "name": "Plantation Dew",
+      "kind": "Standard",
+      "wait": "38",
+      "room": 2,
+      "size": "48",
+      "type": "2-room Flexi",
+      "low": 158000,
+      "high": 207000,
+      "units": 136
+    },
+    {
+      "launch": "nov",
+      "town": "Tengah",
+      "name": "Plantation Dew",
+      "kind": "Standard",
+      "wait": "38",
+      "room": 3,
+      "size": "69",
+      "type": "3-room",
+      "low": 266000,
+      "high": 317000,
+      "units": 84
+    },
+    {
+      "launch": "nov",
+      "town": "Tengah",
+      "name": "Plantation Dew",
+      "kind": "Standard",
+      "wait": "38",
+      "room": 4,
+      "size": "93",
+      "type": "4-room",
+      "low": 339000,
+      "high": 445000,
+      "units": 168
+    },
+    {
+      "launch": "nov",
+      "town": "Tengah",
+      "name": "Plantation Dew",
+      "kind": "Standard",
+      "wait": "38",
+      "room": 5,
+      "size": "113",
+      "type": "5-room",
+      "low": 494000,
+      "high": 626000,
+      "units": 252
+    },
+    {
+      "launch": "nov",
+      "town": "Yishun",
+      "name": "Chencharu Acres",
+      "kind": "Standard",
+      "wait": "39 / 41",
+      "room": 2,
+      "size": "40",
+      "type": "2-room Flexi",
+      "low": 151000,
+      "high": 191000,
+      "units": 84
+    },
+    {
+      "launch": "nov",
+      "town": "Yishun",
+      "name": "Chencharu Acres",
+      "kind": "Standard",
+      "wait": "39 / 41",
+      "room": 2,
+      "size": "48",
+      "type": "2-room Flexi",
+      "low": 177000,
+      "high": 224000,
+      "units": 308
+    },
+    {
+      "launch": "nov",
+      "town": "Yishun",
+      "name": "Chencharu Acres",
+      "kind": "Standard",
+      "wait": "39 / 41",
+      "room": 3,
+      "size": "69",
+      "type": "3-room",
+      "low": 297000,
+      "high": 355000,
+      "units": 84
+    },
+    {
+      "launch": "nov",
+      "town": "Yishun",
+      "name": "Chencharu Acres",
+      "kind": "Standard",
+      "wait": "39 / 41",
+      "room": 4,
+      "size": "93",
+      "type": "4-room",
+      "low": 353000,
+      "high": 428000,
+      "units": 462
+    },
+    {
+      "launch": "nov",
+      "town": "Yishun",
+      "name": "Chencharu Acres",
+      "kind": "Standard",
+      "wait": "39 / 41",
+      "room": 5,
+      "size": "113",
+      "type": "5-room",
+      "low": 484000,
+      "high": 604000,
+      "units": 644
+    },
+    {
+      "launch": "nov",
+      "town": "Bedok",
+      "name": "Bayshore Sails",
+      "kind": "Plus",
+      "wait": "44",
+      "room": 2,
+      "size": "38 - 40",
+      "type": "2-room Flexi",
+      "low": 208000,
+      "high": 292000,
+      "units": 322
+    },
+    {
+      "launch": "nov",
+      "town": "Bedok",
+      "name": "Bayshore Sails",
+      "kind": "Plus",
+      "wait": "44",
+      "room": 2,
+      "size": "48",
+      "type": "2-room Flexi",
+      "low": 272000,
+      "high": 360000,
+      "units": 568
+    },
+    {
+      "launch": "nov",
+      "town": "Bedok",
+      "name": "Bayshore Sails",
+      "kind": "Plus",
+      "wait": "44",
+      "room": 3,
+      "size": "67",
+      "type": "3-room",
+      "low": 409000,
+      "high": 526000,
+      "units": 90
+    },
+    {
+      "launch": "nov",
+      "town": "Bedok",
+      "name": "Bayshore Sails",
+      "kind": "Plus",
+      "wait": "44",
+      "room": 4,
+      "size": "90",
+      "type": "4-room",
+      "low": 580000,
+      "high": 758000,
+      "units": 657
+    },
+    {
+      "launch": "nov",
+      "town": "Bedok",
+      "name": "Bayshore Oasis",
+      "kind": "Plus",
+      "wait": "38",
+      "room": 2,
+      "size": "40",
+      "type": "2-room Flexi",
+      "low": 230000,
+      "high": 298000,
+      "units": 87
+    },
+    {
+      "launch": "nov",
+      "town": "Bedok",
+      "name": "Bayshore Oasis",
+      "kind": "Plus",
+      "wait": "38",
+      "room": 2,
+      "size": "48",
+      "type": "2-room Flexi",
+      "low": 261000,
+      "high": 378000,
+      "units": 260
+    },
+    {
+      "launch": "nov",
+      "town": "Bedok",
+      "name": "Bayshore Oasis",
+      "kind": "Plus",
+      "wait": "38",
+      "room": 4,
+      "size": "90",
+      "type": "4-room",
+      "low": 559000,
+      "high": 786000,
+      "units": 508
+    },
+    {
+      "launch": "nov",
+      "town": "Geylang",
+      "name": "Merpati Meadow",
+      "kind": "Plus",
+      "wait": "39",
+      "room": 2,
+      "size": "40",
+      "type": "2-room Flexi",
+      "low": 253000,
+      "high": 300000,
+      "units": 33
+    },
+    {
+      "launch": "nov",
+      "town": "Geylang",
+      "name": "Merpati Meadow",
+      "kind": "Plus",
+      "wait": "39",
+      "room": 2,
+      "size": "48",
+      "type": "2-room Flexi",
+      "low": 306000,
+      "high": 378000,
+      "units": 134
+    },
+    {
+      "launch": "nov",
+      "town": "Geylang",
+      "name": "Merpati Meadow",
+      "kind": "Plus",
+      "wait": "39",
+      "room": 4,
+      "size": "89",
+      "type": "4-room",
+      "low": 545000,
+      "high": 726000,
+      "units": 271
+    },
+    {
+      "launch": "nov",
+      "town": "Toa Payoh",
+      "name": "Toa Payoh Hillside",
+      "kind": "Prime",
+      "wait": "45",
+      "room": 2,
+      "size": "40",
+      "type": "2-room Flexi",
+      "low": 243000,
+      "high": 322000,
+      "units": 156
+    },
+    {
+      "launch": "nov",
+      "town": "Toa Payoh",
+      "name": "Toa Payoh Hillside",
+      "kind": "Prime",
+      "wait": "45",
+      "room": 2,
+      "size": "49",
+      "type": "2-room Flexi",
+      "low": 301000,
+      "high": 400000,
+      "units": 436
+    },
+    {
+      "launch": "nov",
+      "town": "Toa Payoh",
+      "name": "Toa Payoh Hillside",
+      "kind": "Prime",
+      "wait": "45",
+      "room": 4,
+      "size": "90",
+      "type": "4-room",
+      "low": 558000,
+      "high": 796000,
+      "units": 428
+    },
+    {
+      "launch": "nov",
+      "town": "Toa Payoh",
+      "name": "Toa Payoh Hillside",
+      "kind": "Prime",
+      "wait": "45",
+      "room": 4,
+      "size": "93",
+      "type": "4-room (with balcony)",
+      "low": 619000,
+      "high": 832000,
+      "units": 156
+    }
+  ],
+  "sbf": [
+    {
+      "town": "Ang Mo Kio",
+      "room": 3,
+      "flat": "3-Room",
+      "units": 6,
+      "apps": 29,
+      "first": "2.2",
+      "second": "NA"
+    },
+    {
+      "town": "Ang Mo Kio",
+      "room": 4,
+      "flat": "4-Room",
+      "units": 6,
+      "apps": 79,
+      "first": "7.2",
+      "second": "NA"
+    },
+    {
+      "town": "Ang Mo Kio",
+      "room": 5,
+      "flat": "5-Room/ 3Gen",
+      "units": 3,
+      "apps": 50,
+      "first": "6.0",
+      "second": "NA"
+    },
+    {
+      "town": "Bedok",
+      "room": 3,
+      "flat": "3-Room",
+      "units": 22,
+      "apps": 79,
+      "first": "1.5",
+      "second": "47.0"
+    },
+    {
+      "town": "Bedok",
+      "room": 4,
+      "flat": "4-Room",
+      "units": 42,
+      "apps": 315,
+      "first": "4.8",
+      "second": "61.0"
+    },
+    {
+      "town": "Bedok",
+      "room": 5,
+      "flat": "5-Room",
+      "units": 14,
+      "apps": 86,
+      "first": "3.1",
+      "second": "NA"
+    },
+    {
+      "town": "Bishan",
+      "room": 3,
+      "flat": "3-Room",
+      "units": 6,
+      "apps": 44,
+      "first": "3.5",
+      "second": "NA"
+    },
+    {
+      "town": "Bishan",
+      "room": 4,
+      "flat": "4-Room",
+      "units": 23,
+      "apps": 318,
+      "first": "8.5",
+      "second": "131.0"
+    },
+    {
+      "town": "Bukit Batok",
+      "room": 3,
+      "flat": "3-Room",
+      "units": 15,
+      "apps": 82,
+      "first": "2.1",
+      "second": "NA"
+    },
+    {
+      "town": "Bukit Batok",
+      "room": 4,
+      "flat": "4-Room",
+      "units": 21,
+      "apps": 145,
+      "first": "3.7",
+      "second": "72.0"
+    },
+    {
+      "town": "Bukit Batok",
+      "room": 5,
+      "flat": "5-Room/ 3Gen",
+      "units": 21,
+      "apps": 49,
+      "first": "0.8",
+      "second": "34.0"
+    },
+    {
+      "town": "Bukit Merah",
+      "room": 3,
+      "flat": "3-Room",
+      "units": 263,
+      "apps": 152,
+      "first": "0.2",
+      "second": "7.8"
+    },
+    {
+      "town": "Bukit Merah",
+      "room": 4,
+      "flat": "4-Room",
+      "units": 527,
+      "apps": 985,
+      "first": "1.2",
+      "second": "14.0"
+    },
+    {
+      "town": "Bukit Panjang",
+      "room": 4,
+      "flat": "4-Room",
+      "units": 7,
+      "apps": 73,
+      "first": "5.1",
+      "second": "NA"
+    },
+    {
+      "town": "Central Area",
+      "room": 3,
+      "flat": "3-Room",
+      "units": 63,
+      "apps": 41,
+      "first": "0.2",
+      "second": "10.0"
+    },
+    {
+      "town": "Central Area",
+      "room": 4,
+      "flat": "4-Room",
+      "units": 88,
+      "apps": 181,
+      "first": "1.3",
+      "second": "18.0"
+    },
+    {
+      "town": "Choa Chu Kang",
+      "room": 4,
+      "flat": "4-Room",
+      "units": 18,
+      "apps": 185,
+      "first": "6.6",
+      "second": "NA"
+    },
+    {
+      "town": "Choa Chu Kang",
+      "room": 5,
+      "flat": "5-Room/ Executive",
+      "units": 13,
+      "apps": 189,
+      "first": "7.5",
+      "second": "NA"
+    },
+    {
+      "town": "Geylang",
+      "room": 3,
+      "flat": "3-Room",
+      "units": 13,
+      "apps": 35,
+      "first": "1.5",
+      "second": "NA"
+    },
+    {
+      "town": "Geylang",
+      "room": 4,
+      "flat": "4-Room",
+      "units": 27,
+      "apps": 129,
+      "first": "2.8",
+      "second": "55.0"
+    },
+    {
+      "town": "Hougang",
+      "room": 4,
+      "flat": "4-Room",
+      "units": 14,
+      "apps": 150,
+      "first": "6.1",
+      "second": "NA"
+    },
+    {
+      "town": "Jurong East/ West",
+      "room": 3,
+      "flat": "3-Room",
+      "units": 14,
+      "apps": 84,
+      "first": "2.0",
+      "second": "NA"
+    },
+    {
+      "town": "Jurong East/ West",
+      "room": 4,
+      "flat": "4-Room",
+      "units": 21,
+      "apps": 241,
+      "first": "6.9",
+      "second": "104.0"
+    },
+    {
+      "town": "Jurong East/ West",
+      "room": 5,
+      "flat": "5-Room/ Executive",
+      "units": 8,
+      "apps": 55,
+      "first": "3.1",
+      "second": "NA"
+    },
+    {
+      "town": "Kallang/Whampoa",
+      "room": 3,
+      "flat": "3-Room",
+      "units": 141,
+      "apps": 120,
+      "first": "0.4",
+      "second": "9.9"
+    },
+    {
+      "town": "Kallang/Whampoa",
+      "room": 4,
+      "flat": "4-Room",
+      "units": 384,
+      "apps": 732,
+      "first": "1.1",
+      "second": "16.6"
+    },
+    {
+      "town": "Pasir Ris",
+      "room": 3,
+      "flat": "3-Room",
+      "units": 9,
+      "apps": 65,
+      "first": "2.1",
+      "second": "NA"
+    },
+    {
+      "town": "Pasir Ris",
+      "room": 4,
+      "flat": "4-Room",
+      "units": 6,
+      "apps": 108,
+      "first": "10.0",
+      "second": "NA"
+    },
+    {
+      "town": "Pasir Ris",
+      "room": 5,
+      "flat": "5-Room/ Executive",
+      "units": 10,
+      "apps": 184,
+      "first": "7.9",
+      "second": "NA"
+    },
+    {
+      "town": "Punggol",
+      "room": 3,
+      "flat": "3-Room",
+      "units": 5,
+      "apps": 57,
+      "first": "4.4",
+      "second": "NA"
+    },
+    {
+      "town": "Punggol",
+      "room": 4,
+      "flat": "4-Room",
+      "units": 17,
+      "apps": 244,
+      "first": "6.8",
+      "second": "NA"
+    },
+    {
+      "town": "Punggol",
+      "room": 5,
+      "flat": "5-Room",
+      "units": 11,
+      "apps": 128,
+      "first": "5.0",
+      "second": "NA"
+    },
+    {
+      "town": "Queenstown",
+      "room": 3,
+      "flat": "3-Room",
+      "units": 495,
+      "apps": 94,
+      "first": "0.1",
+      "second": "2.9"
+    },
+    {
+      "town": "Queenstown",
+      "room": 4,
+      "flat": "4-Room",
+      "units": 710,
+      "apps": 821,
+      "first": "0.7",
+      "second": "10.0"
+    },
+    {
+      "town": "Queenstown",
+      "room": 5,
+      "flat": "5-Room",
+      "units": 2,
+      "apps": 7,
+      "first": "1.5",
+      "second": "NA"
+    },
+    {
+      "town": "Sembawang",
+      "room": 3,
+      "flat": "3-Room",
+      "units": 7,
+      "apps": 65,
+      "first": "4.4",
+      "second": "NA"
+    },
+    {
+      "town": "Sembawang",
+      "room": 5,
+      "flat": "5-Room/ 3Gen",
+      "units": 11,
+      "apps": 118,
+      "first": "5.4",
+      "second": "NA"
+    },
+    {
+      "town": "Sengkang",
+      "room": 3,
+      "flat": "3-Room",
+      "units": 7,
+      "apps": 91,
+      "first": "4.0",
+      "second": "NA"
+    },
+    {
+      "town": "Sengkang",
+      "room": 4,
+      "flat": "4-Room",
+      "units": 7,
+      "apps": 209,
+      "first": "14.7",
+      "second": "NA"
+    },
+    {
+      "town": "Sengkang",
+      "room": 5,
+      "flat": "5-Room/ 3Gen",
+      "units": 11,
+      "apps": 284,
+      "first": "9.9",
+      "second": "NA"
+    },
+    {
+      "town": "Serangoon",
+      "room": 4,
+      "flat": "4-Room",
+      "units": 8,
+      "apps": 121,
+      "first": "10.8",
+      "second": "NA"
+    },
+    {
+      "town": "Tampines",
+      "room": 3,
+      "flat": "3-Room",
+      "units": 18,
+      "apps": 96,
+      "first": "1.7",
+      "second": "NA"
+    },
+    {
+      "town": "Tampines",
+      "room": 4,
+      "flat": "4-Room",
+      "units": 45,
+      "apps": 374,
+      "first": "5.3",
+      "second": "72.5"
+    },
+    {
+      "town": "Tampines",
+      "room": 5,
+      "flat": "5-Room",
+      "units": 22,
+      "apps": 331,
+      "first": "6.7",
+      "second": "190.0"
+    },
+    {
+      "town": "Tengah",
+      "room": 3,
+      "flat": "3-Room",
+      "units": 11,
+      "apps": 114,
+      "first": "4.4",
+      "second": "NA"
+    },
+    {
+      "town": "Tengah",
+      "room": 4,
+      "flat": "4-Room",
+      "units": 46,
+      "apps": 335,
+      "first": "4.5",
+      "second": "69.0"
+    },
+    {
+      "town": "Tengah",
+      "room": 5,
+      "flat": "5-Room",
+      "units": 31,
+      "apps": 263,
+      "first": "4.4",
+      "second": "130.0"
+    },
+    {
+      "town": "Toa Payoh",
+      "room": 3,
+      "flat": "3-Room",
+      "units": 11,
+      "apps": 29,
+      "first": "1.0",
+      "second": "NA"
+    },
+    {
+      "town": "Toa Payoh",
+      "room": 4,
+      "flat": "4-Room",
+      "units": 28,
+      "apps": 190,
+      "first": "4.2",
+      "second": "76.0"
+    },
+    {
+      "town": "Toa Payoh",
+      "room": 5,
+      "flat": "5-Room/ Executive",
+      "units": 2,
+      "apps": 16,
+      "first": "2.0",
+      "second": "NA"
+    },
+    {
+      "town": "Woodlands",
+      "room": 3,
+      "flat": "3-Room",
+      "units": 6,
+      "apps": 119,
+      "first": "8.3",
+      "second": "NA"
+    },
+    {
+      "town": "Woodlands",
+      "room": 4,
+      "flat": "4-Room",
+      "units": 36,
+      "apps": 500,
+      "first": "8.1",
+      "second": "218.0"
+    },
+    {
+      "town": "Woodlands",
+      "room": 5,
+      "flat": "5-Room",
+      "units": 33,
+      "apps": 494,
+      "first": "6.8",
+      "second": "277.0"
+    },
+    {
+      "town": "Yishun",
+      "room": 3,
+      "flat": "3-Room",
+      "units": 15,
+      "apps": 120,
+      "first": "3.1",
+      "second": "NA"
+    },
+    {
+      "town": "Yishun",
+      "room": 4,
+      "flat": "4-Room",
+      "units": 73,
+      "apps": 405,
+      "first": "2.7",
+      "second": "73.0"
+    },
+    {
+      "town": "Yishun",
+      "room": 5,
+      "flat": "5-Room",
+      "units": 53,
+      "apps": 235,
+      "first": "1.9",
+      "second": "69.5"
+    }
+  ],
+  "future": [
+    {
+      "town": "Bishan",
+      "site": "Sin Ming",
+      "units": 1070,
+      "rooms": [
+        2,
+        3,
+        4
+      ],
+      "mix": [
+        {
+          "flat": "2-room",
+          "count": 520
+        },
+        {
+          "flat": "3-room",
+          "count": 80
+        },
+        {
+          "flat": "4-room",
+          "count": 470
+        }
+      ]
+    },
+    {
+      "town": "Tampines",
+      "site": "Simei Road / Upper Changi",
+      "units": 460,
+      "rooms": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "mix": [
+        {
+          "flat": "2-room",
+          "count": 120
+        },
+        {
+          "flat": "3-room",
+          "count": 100
+        },
+        {
+          "flat": "4-room",
+          "count": 120
+        },
+        {
+          "flat": "5-room",
+          "count": 120
+        }
+      ]
+    },
+    {
+      "town": "Tampines",
+      "site": "Street 11",
+      "units": 330,
+      "rooms": [
+        4
+      ],
+      "mix": [
+        {
+          "flat": "4-room",
+          "count": 90
+        },
+        {
+          "flat": "Community Care Apartments",
+          "count": 240
+        }
+      ]
+    },
+    {
+      "town": "Tengah",
+      "site": "Brickland",
+      "units": 1280,
+      "rooms": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "mix": [
+        {
+          "flat": "2-room",
+          "count": 410
+        },
+        {
+          "flat": "3-room",
+          "count": 80
+        },
+        {
+          "flat": "4-room",
+          "count": 350
+        },
+        {
+          "flat": "5-room",
+          "count": 440
+        }
+      ]
+    },
+    {
+      "town": "Toa Payoh",
+      "site": "Mount Pleasant",
+      "units": 1140,
+      "rooms": [
+        2,
+        3,
+        4
+      ],
+      "mix": [
+        {
+          "flat": "2-room",
+          "count": 450
+        },
+        {
+          "flat": "3-room",
+          "count": 90
+        },
+        {
+          "flat": "4-room",
+          "count": 600
+        }
+      ]
+    }
+  ]
+}

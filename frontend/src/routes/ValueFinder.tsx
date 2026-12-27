@@ -88,6 +88,7 @@ function ResultRow({ match, period, low }: { match: Match; period: string; low: 
         <div className="vf-caption">
           {num(Math.round(toFeet(sqm)))} sqft{flat ? ' · ' + flat.toLowerCase() : ''} · {dateLabel(month)}
         </div>
+        {p.type === 'HDB' && <Link className="block text-xs" to={`/research?town=${encodeURIComponent(p.area)}&room=${Number(flat?.[0]) || 0}&price=${price}&project=${p.id}`}>Rent & wait vs buy ↗</Link>}
         <div className="vf-caption">
           {Math.abs(gap).toFixed(1)}% lower · {count} {count === 1 ? 'match' : 'matches'}
         </div>

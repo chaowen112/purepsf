@@ -53,6 +53,27 @@ make smoke-api             # API smoke tests
 make frontend-dev          # Vite dev server on :5173
 ```
 
+## Housing research
+
+`/research` compares buy vs wait; `?tab=supply` and `?tab=land` open the
+new-flat and land registers. The calculation runs locally. Do not log household
+inputs. The optional link from Value Finder passes a public sale, not a budget.
+
+This is a dated release, not a live feed. `frontend/src/data/housing.json` carries
+source URLs. Refresh HDB Q3 town medians from the rent/resale annexes, preserving
+both suppressed and absent cells as nulls. Match BTO by name, type, area and exercise;
+selection-to-completion waits are not move-in dates. Keep proposed flats separate
+from historical BTO and SBF demand. Recheck dates and town classifications before
+publishing. Never infer a household's ballot probability from application rates.
+
+Use the URA vacant-site register and HDB EC awards for 99-year residential or
+residential/commercial sites, not white sites or assisted living. Keep planned
+sites unpriced. For EC links require an exact named project and single-unit new
+sales. Never treat the difference between bid per permissible GFA and sale per
+unit area as profit. Update snapshot counts and test anchored records in
+`frontend/tests/housing.test.mjs` whenever coverage changes. Run the full frontend
+build and tests before releasing the snapshot.
+
 ## Relative Value on project pages
 
 `GET /api/projects/{id}/relative-value` serves the nearby resale comparison.

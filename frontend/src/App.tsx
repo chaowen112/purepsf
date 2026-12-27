@@ -10,6 +10,7 @@ import type { SearchHit } from './api'
 import { lazy, Suspense } from 'react'
 
 const Finder = lazy(() => import('./routes/ValueFinder'))
+const Research = lazy(() => import('./routes/Research'))
 
 const SITE = 'https://purepsf.tet.sg'
 
@@ -44,15 +45,16 @@ export default function App() {
       </Helmet>
 
       <header className="flex items-center justify-between border-b bg-white px-4 py-2.5 shadow-sm flex-shrink-0">
-        <div className="flex w-full flex-wrap items-center gap-2 md:w-auto md:flex-nowrap md:gap-3">
+        <div className="flex w-full flex-wrap items-center gap-2 lg:w-auto lg:flex-nowrap lg:gap-3">
           <Link to="/" className="text-lg font-semibold text-slate-800 hover:text-slate-900">purePSF</Link>
-          <nav aria-label="Main" className="flex shrink-0 gap-0.5 whitespace-nowrap text-[13px] sm:gap-1 sm:text-sm">
+          <nav aria-label="Main" className="flex max-w-full flex-wrap gap-0.5 whitespace-nowrap text-[13px] sm:gap-1 sm:text-sm">
             <NavBtn to="/" label="Map" end />
             <NavBtn to="/agents" label="Agents" />
             <a href="/trends" className="rounded px-1.5 sm:px-3 py-1 text-slate-600 hover:bg-slate-100">Trends</a>
             <NavBtn to="/value-finder" label="Value Finder" />
+            <NavBtn to="/research" label="Research" />
           </nav>
-          {!location.pathname.startsWith('/value-finder') && <SearchBox onPick={handleSearchPick} />}
+          {!location.pathname.startsWith('/value-finder') && !location.pathname.startsWith('/research') && <SearchBox onPick={handleSearchPick} />}
         </div>
         <p className="hidden text-xs text-slate-400 truncate ml-3 lg:block">
           Independent project · Data sourced from URA, HDB &amp; CEA under the{' '}
@@ -77,6 +79,9 @@ export default function App() {
           <Route path="/agents" element={<AgentsRoute />} />
           <Route path="/value-finder" element={
             <Suspense fallback={<p role="status" className="p-6">Loading Value Finder…</p>}><Finder /></Suspense>
+          } />
+          <Route path="/research" element={
+            <Suspense fallback={<p role="status" className="p-6">Loading research…</p>}><Research /></Suspense>
           } />
           <Route path="*" element={<NotFound />} />
         </Routes>
