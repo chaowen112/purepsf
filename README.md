@@ -53,6 +53,18 @@ make smoke-api             # API smoke tests
 make frontend-dev          # Vite dev server on :5173
 ```
 
+## Relative Value on project pages
+
+`GET /api/projects/{id}/relative-value` serves the nearby resale comparison.
+The legacy `/comparison` response is retained for old clients only. Never substitute
+that raw neighbourhood average when a matched comparison is unavailable.
+
+The provider is optional and deployed separately. Compose mounts `PUREPSF_VALUE_DIR`
+(default `$HOME/.config/purepsf/relative-value`) read-only. For native runs, point
+`RELATIVE_VALUE_QUERY` at the operator-supplied provider file. Restart the backend
+after replacing it. Without the provider the card reports unavailability; transaction
+history and the map work independently. Do not commit private provider assets.
+
 ## Trends snapshot
 
 `/trends` is an independent static dashboard, not a live valuation. Vite serves it in

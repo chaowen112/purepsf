@@ -14,12 +14,13 @@ import (
 )
 
 type Server struct {
-	pool   *pgxpool.Pool
-	logger *slog.Logger
+	pool     *pgxpool.Pool
+	logger   *slog.Logger
+	valueSQL string
 }
 
 func NewRouter(pool *pgxpool.Pool, logger *slog.Logger) http.Handler {
-	s := &Server{pool: pool, logger: logger}
+	s := &Server{pool: pool, logger: logger, valueSQL: loadValueQuery(logger)}
 
 	r := chi.NewRouter()
 	r.Use(middleware.Recoverer)
@@ -51,6 +52,7 @@ func NewRouter(pool *pgxpool.Pool, logger *slog.Logger) http.Handler {
 			r.Get("/projects/{id}", s.handleGetProject)
 			r.Get("/projects/{id}/transactions", s.handleProjectTransactions)
 			r.Get("/projects/{id}/comparison", s.handleProjectComparison)
+			r.Get("/projects/{id}/relative-value", s.handleRelativeValue)
 			r.Get("/tracked", s.handleTracked)
 			r.Get("/subzones/stats", s.handleSubzoneStats)
 			r.Get("/subzones/{id}", s.handleSubzoneSummary)
@@ -72,7 +74,6 @@ func (s *Server) handleHealth(w http.ResponseWriter, r *http.Request) {
 	}
 	writeJSON(w, http.StatusOK, map[string]string{"status": "ok"})
 }
-
 
 func writeJSON(w http.ResponseWriter, status int, body any) {
 	w.Header().Set("Content-Type", "application/json")

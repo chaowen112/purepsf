@@ -61,7 +61,7 @@ export default function App() {
         </p>
       </header>
 
-      <main className="flex flex-1 overflow-hidden">
+      <main className="relative flex flex-1 overflow-hidden">
         <Routes>
           <Route path="/" element={<MapShell />}>
             <Route index element={null} />

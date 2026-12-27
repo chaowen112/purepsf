@@ -1,9 +1,10 @@
 import { useEffect, useMemo, useState } from 'react'
 import {
   CartesianGrid, ResponsiveContainer, Scatter, ScatterChart,
-  Tooltip, XAxis, YAxis, ReferenceLine,
+  Tooltip, XAxis, YAxis,
 } from 'recharts'
-import { fetchComparison, fetchTransactions, type Comparison, type ProjectSummary, type Transaction } from '../api'
+import RelativeValueCard from './RelativeValueCard'
+import { fetchTransactions, type ProjectSummary, type Transaction } from '../api'
 
 type Props = { project: ProjectSummary; onClose: () => void }
 
@@ -153,20 +154,16 @@ async function resolvePropertyGuruLinks(project: ProjectSummary, signal: AbortSi
 
 export default function ProjectPanel({ project, onClose }: Props) {
   const [txns, setTxns] = useState<Transaction[] | null>(null)
-  const [comp, setComp] = useState<Comparison | null>(null)
-  const [loading, setLoading] = useState(true)
+  const [failed, setFailed] = useState(false)
 
   useEffect(() => {
-    setLoading(true)
+    let active = true
+    setFailed(false)
     setTxns(null)
-    setComp(null)
-    Promise.all([
-      fetchTransactions(project.id),
-      fetchComparison(project.id),
-    ]).then(([t, c]) => {
-      setTxns(t)
-      setComp(c)
-    }).finally(() => setLoading(false))
+    fetchTransactions(project.id)
+      .then(t => { if (active) setTxns(t) })
+      .catch(() => { if (active) setFailed(true) })
+    return () => { active = false }
   }, [project.id])
 
   const addrLine = [project.street, project.postal_code ? `S(${project.postal_code})` : null]
@@ -185,9 +182,6 @@ export default function ProjectPanel({ project, onClose }: Props) {
         return acc
       }, {})
     : {}
-
-  const ownPsf = comp?.own.avg_psf
-  const nearbyPsf = comp?.nearby_500m.avg_psf
 
   return (
     <div className="flex h-full flex-col bg-white shadow-xl">
@@ -225,7 +219,7 @@ export default function ProjectPanel({ project, onClose }: Props) {
       </div>
 
       <div className="flex-1 overflow-y-auto px-4 py-3 space-y-5">
-        {loading && <p className="text-sm text-slate-400">Loading…</p>}
+        <RelativeValueCard key={project.id} project={project} />
 
         {/* Tenure / lease block */}
         <TenureBlock project={project} />
@@ -236,22 +230,8 @@ export default function ProjectPanel({ project, onClose }: Props) {
         {/* External listing portal link-outs */}
         <PropertyGuruBlock project={project} />
 
-        {/* Comparison stats */}
-        {comp && (
-          <div className="grid grid-cols-3 gap-2 text-center">
-            <Stat label="Own avg PSF" value={ownPsf ? `$${ownPsf.toLocaleString()}` : '—'} />
-            <Stat
-              label="Nearby 500m"
-              value={nearbyPsf ? `$${nearbyPsf.toLocaleString()}` : '—'}
-              sub={nearbyPsf ? `${comp.nearby_500m.count} txns` : undefined}
-            />
-            <Stat
-              label="Premium"
-              value={comp.premium_pct != null ? `${comp.premium_pct > 0 ? '+' : ''}${comp.premium_pct.toFixed(1)}%` : '—'}
-              accent={comp.premium_pct != null ? (comp.premium_pct > 0 ? 'text-red-500' : 'text-green-500') : undefined}
-            />
-          </div>
-        )}
+        {failed && <p role="alert" className="text-sm text-slate-600">Could not load transaction history.</p>}
+        {!txns && !failed && <p className="text-sm text-slate-500">Loading sales…</p>}
 
         {/* PSF scatter plot */}
         {txns && txns.length > 0 && (
@@ -289,14 +269,6 @@ export default function ProjectPanel({ project, onClose }: Props) {
                     )
                   }}
                 />
-                {ownPsf && (
-                  <ReferenceLine y={ownPsf} stroke="#94a3b8" strokeDasharray="4 2"
-                    label={{ value: 'avg', position: 'insideTopRight', fontSize: 10, fill: '#94a3b8' }} />
-                )}
-                {nearbyPsf && (
-                  <ReferenceLine y={nearbyPsf} stroke="#f97316" strokeDasharray="4 2"
-                    label={{ value: '500m', position: 'insideTopRight', fontSize: 10, fill: '#f97316' }} />
-                )}
                 {Object.entries(byType).map(([type, data]) => (
                   <Scatter
                     key={type}
@@ -328,9 +300,9 @@ export default function ProjectPanel({ project, onClose }: Props) {
         )}
 
         {/* Date range footer */}
-        {txns && comp?.own.date_from && comp?.own.date_to && (
+        {txns && txns.length > 0 && (
           <p className="text-xs text-slate-400">
-            range · {comp.own.date_from.slice(0, 7)} – {comp.own.date_to.slice(0, 7)}
+            range · {txns[txns.length - 1].contract_date.slice(0, 7)} – {txns[0].contract_date.slice(0, 7)}
           </p>
         )}
       </div>
@@ -501,18 +473,6 @@ function HDBMetadataBlock({ project }: { project: ProjectSummary }) {
         </div>
       </div>
       {mix && <p className="mt-1 text-xs text-slate-500">{mix}</p>}
-    </div>
-  )
-}
-
-function Stat({ label, value, sub, accent }: {
-  label: string; value: string; sub?: string; accent?: string
-}) {
-  return (
-    <div className="rounded bg-slate-50 px-2 py-2">
-      <div className="text-xs text-slate-400 mb-0.5">{label}</div>
-      <div className={`text-lg font-semibold ${accent ?? 'text-slate-800'}`}>{value}</div>
-      {sub && <div className="text-xs text-slate-400">{sub}</div>}
     </div>
   )
 }

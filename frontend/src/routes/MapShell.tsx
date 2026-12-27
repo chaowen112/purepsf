@@ -51,7 +51,7 @@ export default function MapShell() {
 
   return (
     <>
-      <div className={`relative flex-1 transition-all ${panelOpen ? 'mr-[360px]' : ''}`}>
+      <div className={`relative flex-1 transition-all ${panelOpen ? 'sm:mr-[360px]' : ''}`}>
         <MapView
           projects={projects}
           selectedId={selectedProjectId}
@@ -65,7 +65,7 @@ export default function MapShell() {
         <ProjectFilterBar value={filters} onChange={handleFiltersChange} />
       </div>
       {panelOpen && (
-        <aside className="absolute right-0 top-[52px] bottom-0 w-[360px] overflow-hidden border-l">
+        <aside className="absolute inset-y-0 right-0 z-10 w-full overflow-hidden border-l bg-white sm:w-[360px]">
           <Outlet context={{ setFlyTarget } satisfies MapShellContext} />
         </aside>
       )}

@@ -41,6 +41,9 @@ services:
       DATABASE_URL: postgres://${POSTGRES_USER:-purepsf}:${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}@${COMPOSE_POSTGRES_HOST:-postgres}:${COMPOSE_POSTGRES_PORT:-5432}/${POSTGRES_DB:-purepsf}?sslmode=${POSTGRES_SSLMODE:-disable}
       BACKEND_PORT: "8080"
       BACKEND_LOG_LEVEL: ${BACKEND_LOG_LEVEL:-info}
+      RELATIVE_VALUE_QUERY: /etc/purepsf/relative-value/compare.sql
+    volumes:
+      - ${PUREPSF_VALUE_DIR:-${HOME}/.config/purepsf/relative-value}:/etc/purepsf/relative-value:ro
     # Frontend nginx uses the internal network. The host port also serves direct probes.
     expose: ["8080"]
     ports:

@@ -19,16 +19,19 @@ export default function ProjectRoute() {
 
   useEffect(() => {
     if (!Number.isFinite(id)) return
+    let active = true
     setProject(null)
     setNotFound(false)
     fetchProject(id)
       .then((p) => {
+        if (!active) return
         setProject(p)
         if (p.lat != null && p.lng != null) {
           setFlyTarget({ lng: p.lng, lat: p.lat, zoom: 16, nonce: Date.now() })
         }
       })
-      .catch(() => setNotFound(true))
+      .catch(() => { if (active) setNotFound(true) })
+    return () => { active = false }
   }, [id, setFlyTarget])
 
   if (notFound) {
@@ -38,14 +41,14 @@ export default function ProjectRoute() {
       </div>
     )
   }
-  if (!project) {
+  if (!project || project.id !== id) {
     return <div className="flex h-full flex-col bg-white p-4 text-sm text-slate-400">Loading…</div>
   }
 
   return (
     <>
       <ProjectMeta project={project} />
-      <ProjectPanel project={project} onClose={() => navigate('/')} />
+      <ProjectPanel key={project.id} project={project} onClose={() => navigate('/')} />
     </>
   )
 }

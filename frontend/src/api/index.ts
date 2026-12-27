@@ -54,17 +54,33 @@ export type Transaction = {
   remaining_lease_at_txn?: number
 }
 
-export type Comparison = {
-  project_id: number
-  own: { avg_psf?: number; count: number; date_from?: string; date_to?: string }
-  nearby_500m: { avg_psf?: number; count: number; radius_m: number }
-  premium_pct?: number
+export type SaleValue = {
+  id: number
+  month: string
+  sqm: number
+  floor: string
+  flat?: string
+  price: number
+  psf: number
+  nearby_psf: number
+  gap_pct: number
+}
+
+export type RelativeValue = {
+  status: 'ok' | 'limited' | 'no_sales' | 'no_location' | 'unsupported'
+  since: string
+  through: string
+  total: number
+  matched: number
+  direction?: 'above' | 'below' | 'similar'
+  gap_pct?: number
+  sales?: SaleValue[]
 }
 
 const BASE = import.meta.env.VITE_API_BASE_URL ?? ''
 
-async function get<T>(path: string): Promise<T> {
-  const res = await fetch(BASE + path)
+async function get<T>(path: string, signal?: AbortSignal): Promise<T> {
+  const res = await fetch(BASE + path, { signal })
   if (!res.ok) throw new Error(`${res.status} ${path}`)
   return res.json()
 }
@@ -87,8 +103,8 @@ export function fetchTransactions(projectId: number) {
   return get<Transaction[]>(`/api/projects/${projectId}/transactions`)
 }
 
-export function fetchComparison(projectId: number) {
-  return get<Comparison>(`/api/projects/${projectId}/comparison`)
+export function fetchRelativeValue(projectId: number, signal: AbortSignal) {
+  return get<RelativeValue>(`/api/projects/${projectId}/relative-value`, signal)
 }
 
 export type SubzoneProperties = {
