@@ -1013,6 +1013,12 @@
           padding-inline: 8px;
         }
       }
+      @media (max-width: 850px) { .bar .snapshot { display: none; } }
+      @media (max-width: 520px) {
+        .bar { height: auto; min-height: 54px; padding-block: 9px; flex-wrap: wrap; gap: 6px; }
+        nav { gap: 2px; white-space: nowrap; }
+        nav a, nav span { padding: 5px 6px; font-size: 13px; }
+      }
     </style>
   </head>
   <body data-last="@@last@@">
@@ -1020,7 +1026,7 @@
       <div class="container bar">
         <a class="brand" href="/">purePSF</a>
         <nav aria-label="Main">
-          <a href="/">Map</a><a href="/agents">Agents</a><span aria-current="page">Trends</span>
+          <a href="/">Map</a><a href="/agents">Agents</a><span aria-current="page">Trends</span><a href="/value-finder">Value Finder</a>
         </nav>
         <span class="snapshot"
           ><svg viewBox="0 0 24 24" aria-hidden="true">

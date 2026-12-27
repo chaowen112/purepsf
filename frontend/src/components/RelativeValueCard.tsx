@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { useSearchParams } from 'react-router-dom'
 import { fetchRelativeValue, type ProjectSummary, type RelativeValue, type SaleValue } from '../api'
 
 const money = (n: number) => `S$${Math.round(n).toLocaleString('en-SG')}`
@@ -8,12 +9,15 @@ const month = (s: string) => new Date(`${s}-01T00:00:00Z`).toLocaleDateString('e
 })
 
 function IndividualSales({ sales }: { sales: SaleValue[] }) {
-  const [index, setIndex] = useState(0)
+  const [params] = useSearchParams()
+  const requested = params.get('sale')
+  const initial = sales.findIndex(s => String(s.id) === requested)
+  const [index, setIndex] = useState(Math.max(0, initial))
   const sale = sales[index]
   return (
-    <details className="mt-3 border-t border-slate-200 pt-2">
+    <details open={initial >= 0} className="mt-3 border-t border-slate-200 pt-2">
       <summary className="cursor-pointer py-1 text-sm font-medium text-blue-700 focus-visible:outline-blue-600">
-        Compare individual sales
+        {requested && initial < 0 ? 'Selected sale unavailable. See other sales' : 'Compare individual sales'}
       </summary>
       <label className="mt-2 block text-xs text-slate-600">
         Select a resale here

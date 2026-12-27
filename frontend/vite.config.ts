@@ -24,6 +24,10 @@ export default defineConfig({
   server: {
     port: 5173,
     proxy: {
+      "/api/value-finder": {
+        target: process.env.PUREPSF_FINDER_ORIGIN ?? "http://localhost:80",
+        changeOrigin: true,
+      },
       "/api": {
         target: process.env.VITE_API_BASE_URL ?? "http://localhost:8080",
         changeOrigin: true,

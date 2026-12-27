@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { useNavigate, useOutletContext, useParams } from 'react-router-dom'
+import { useLocation, useNavigate, useOutletContext, useParams } from 'react-router-dom'
 import { Helmet } from 'react-helmet-async'
 import ProjectPanel from '../components/ProjectPanel'
 import { fetchProject, type ProjectSummary } from '../api'
@@ -11,6 +11,7 @@ const SITE = 'https://purepsf.tet.sg'
 export default function ProjectRoute() {
   const { id: idStr } = useParams<{ id: string; slug?: string }>()
   const navigate = useNavigate()
+  const location = useLocation()
   const { setFlyTarget } = useOutletContext<MapShellContext>()
   const [project, setProject] = useState<ProjectSummary | null>(null)
   const [notFound, setNotFound] = useState(false)
@@ -48,7 +49,7 @@ export default function ProjectRoute() {
   return (
     <>
       <ProjectMeta project={project} />
-      <ProjectPanel key={project.id} project={project} onClose={() => navigate('/')} />
+      <ProjectPanel key={location.key} project={project} onClose={() => location.state?.fromFinder ? navigate(-1) : navigate('/')} />
     </>
   )
 }

@@ -58,6 +58,8 @@ services:
     container_name: purepsf-frontend
     restart: unless-stopped
     depends_on: [backend]
+    volumes:
+      - ${PUREPSF_FINDER_PUBLIC_DIR:-${HOME}/.config/purepsf/value-finder/public}:/srv/finder:ro
     ports:
       - "${FRONTEND_PORT:-80}:80"
     networks: [internal]
