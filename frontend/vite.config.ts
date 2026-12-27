@@ -1,8 +1,10 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 
+import { trends } from "./trends/render.mjs";
+
 export default defineConfig({
-  plugins: [react()],
+  plugins: [react(), trends()],
   build: {
     // The Go SSR response references these two entry assets directly. Keep
     // chunks/media hashed, but give the entry JS/CSS stable names; nginx

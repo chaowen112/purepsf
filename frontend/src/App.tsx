@@ -41,15 +41,16 @@ export default function App() {
       </Helmet>
 
       <header className="flex items-center justify-between border-b bg-white px-4 py-2.5 shadow-sm flex-shrink-0">
-        <div className="flex items-center gap-3">
+        <div className="flex w-full flex-wrap items-center gap-2 sm:w-auto sm:flex-nowrap sm:gap-3">
           <Link to="/" className="text-lg font-semibold text-slate-800 hover:text-slate-900">purePSF</Link>
           <nav className="flex gap-1 text-sm">
             <NavBtn to="/" label="Map" end />
             <NavBtn to="/agents" label="Agents" />
+            <a href="/trends" className="rounded px-3 py-1 text-slate-600 hover:bg-slate-100">Trends</a>
           </nav>
           <SearchBox onPick={handleSearchPick} />
         </div>
-        <p className="text-xs text-slate-400 truncate ml-3">
+        <p className="hidden text-xs text-slate-400 truncate ml-3 lg:block">
           Independent project · Data sourced from URA, HDB &amp; CEA under the{' '}
           <a
             className="underline"

@@ -1,0 +1,1588 @@
+<!doctype html>
+<html lang="en-SG">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Compare HDB, EC and condominium resale trends by Singapore planning area using purePSF data through @@end@@."
+    />
+    <link rel="canonical" href="https://purepsf.tet.sg/trends" />
+    <title>Resale price trends | purePSF</title>
+    <style>
+      /* Hallmark · shape: app screen · genre: modern-minimal · theme: custom
+ * paper: white · accent: slate · display: system · body: system
+ * nav: purePSF tabs · signature: common-base resale chart with quarter ledger · states: populated, sparse, empty, error
+ * axes: white/system/slate · posture: full palette · contrast: pass · v2.0.0 */
+      /* Hallmark · pre-emit critique: P4 H5 E4 S5 R4 V3 · weakest: V, turned the chart key into a quarter ledger */
+      :root {
+        --color-ink: #1e293b;
+        --color-ink-2: #334155;
+        --color-muted: #53647a;
+        --color-paper: #fff;
+        --color-paper-2: #f7f9fc;
+        --color-paper-3: #edf2f8;
+        --color-rule: #dfe6ee;
+        --edge: #bac6d5;
+        --color-focus: #1359cc;
+        --color-accent: var(--color-ink);
+        --color-accent-ink: var(--color-paper);
+        --active: #e9f2ff;
+        --up: #087459;
+        --down: #af3741;
+        --HDB: #2460c5;
+        --EC: #087e75;
+        --Condo: #be5b0b;
+        --clear: transparent;
+        --font-body: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        --font-display: var(--font-body);
+        --text-md: 1rem;
+        --text-sm: 0.875rem;
+        --text-xs: 0.75rem;
+        --text-lg: 1.2rem;
+        --text-xl: 1.44rem;
+        --container: 1160px;
+        --gutter: 32px;
+        --space-3xl: 20px;
+        --radius: 7px;
+        --pad: 22px;
+      }
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        overflow-x: clip;
+      }
+      html {
+        scrollbar-color: var(--color-muted) var(--color-paper);
+        scroll-padding-top: var(--space-3xl);
+      }
+      body {
+        margin: 0;
+        background: var(--color-paper);
+        color: var(--color-ink);
+        font-family: var(--font-body);
+        font-size: var(--text-md);
+        line-height: 1.55;
+        -webkit-font-smoothing: antialiased;
+        caret-color: var(--color-accent);
+      }
+      ::selection {
+        background: color-mix(in oklab, var(--color-accent) 22%, var(--clear));
+        color: var(--color-ink);
+      }
+      :focus-visible {
+        outline: 2px solid var(--color-focus);
+        outline-offset: 2px;
+      }
+      a {
+        color: inherit;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 0.16em;
+      }
+      h1,
+      h2,
+      h3 {
+        margin: 0;
+        font-family: var(--font-display);
+        font-synthesis: none;
+        overflow-wrap: break-word;
+        min-width: 0;
+        text-wrap: balance;
+      }
+      p {
+        margin: 0;
+        text-wrap: pretty;
+      }
+      p:not([class]) {
+        max-width: 65ch;
+      }
+      img,
+      video {
+        max-width: 100%;
+        height: auto;
+        display: block;
+      }
+      svg {
+        display: block;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      button,
+      input,
+      select,
+      textarea {
+        font: inherit;
+      }
+      .container {
+        width: 100%;
+        max-width: var(--container);
+        margin-inline: auto;
+        padding-inline: var(--gutter);
+        box-sizing: border-box;
+      }
+      .num,
+      .figure,
+      td.num {
+        font-variant-numeric: tabular-nums;
+      }
+      .visually-hidden {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
+      }
+
+      body {
+        background: var(--color-paper-2);
+        font-variant-numeric: tabular-nums;
+        line-height: 1.45;
+      }
+      header,
+      .panel {
+        background: var(--color-paper);
+      }
+      header {
+        border-bottom: 1px solid var(--color-rule);
+      }
+      .bar,
+      .headline,
+      .controls,
+      .switch,
+      .period,
+      .series,
+      .key,
+      .row,
+      .heading,
+      nav {
+        display: flex;
+        align-items: center;
+      }
+      .bar {
+        height: 60px;
+        gap: 32px;
+      }
+      .brand {
+        font-size: var(--text-lg);
+        letter-spacing: -0.035em;
+        font-weight: 750;
+        text-decoration: none;
+      }
+      nav {
+        gap: 4px;
+      }
+      nav a,
+      nav span {
+        padding: 8px 16px;
+        text-decoration: none;
+        border-radius: var(--radius);
+        font-size: var(--text-sm);
+        font-weight: 550;
+        color: var(--color-muted);
+      }
+      nav [aria-current],
+      .switch button[aria-pressed='true'] {
+        background: var(--color-accent);
+        color: var(--color-accent-ink);
+      }
+      .snapshot,
+      .sub,
+      .caption,
+      small,
+      details p,
+      #hint,
+      #note,
+      .metric {
+        color: var(--color-muted);
+        font-size: var(--text-sm);
+      }
+      .snapshot {
+        margin-left: auto;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .snapshot svg,
+      .period svg {
+        width: 16px;
+        height: 16px;
+        stroke: currentColor;
+        stroke-width: 1.8;
+        fill: none;
+      }
+      main {
+        padding-block: 24px 48px;
+      }
+      .headline,
+      .controls,
+      .heading,
+      .period,
+      .row {
+        justify-content: space-between;
+        gap: 12px;
+      }
+      h1 {
+        font-size: 1.728rem;
+        letter-spacing: -0.03em;
+      }
+      h2 {
+        font-size: var(--text-lg);
+        letter-spacing: -0.015em;
+      }
+      h1,
+      h2 {
+        font-weight: 680;
+      }
+      .headline {
+        margin-bottom: 16px;
+      }
+      .sub {
+        margin-top: 4px;
+      }
+      .headline a {
+        color: var(--color-muted);
+        font-size: var(--text-sm);
+      }
+      .panel {
+        border: 1px solid var(--color-rule);
+        border-radius: 12px;
+      }
+      .controls {
+        padding: 16px var(--pad);
+        border-bottom: 1px solid var(--color-rule);
+        flex-wrap: wrap;
+      }
+      .area-wrap {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+        margin-right: auto;
+      }
+      .area-wrap label {
+        font-size: var(--text-sm);
+        font-weight: 550;
+      }
+      select,
+      button {
+        cursor: pointer;
+        border: 0;
+        color: inherit;
+        background: var(--clear);
+        padding: 0;
+      }
+      select {
+        max-width: 100%;
+        border: 1px solid var(--edge);
+        height: 40px;
+        border-radius: var(--radius);
+        font-weight: 600;
+        padding: 0 12px;
+        min-width: 195px;
+      }
+      select:hover {
+        border-color: var(--color-muted);
+      }
+      .switch {
+        background: var(--color-paper-3);
+        padding: 4px;
+        border-radius: var(--radius);
+        gap: 0px;
+      }
+      .switch button {
+        min-height: 32px;
+        border-radius: 5px;
+        font-size: var(--text-sm);
+        font-weight: 550;
+        padding: 4px 12px;
+        white-space: nowrap;
+      }
+      .switch button:not([aria-pressed='true']):hover,
+      nav a:hover,
+      tbody tr:hover,
+      .period button:hover,
+      summary:hover {
+        background: var(--color-paper-3);
+        color: var(--color-ink);
+      }
+      .switch button:not([aria-pressed='true']):hover {
+        background: var(--color-paper);
+      }
+      button:active,
+      select:active,
+      a:active {
+        opacity: 0.75;
+      }
+      button:disabled {
+        cursor: not-allowed;
+        opacity: 0.45;
+      }
+      button:focus-visible,
+      a:focus-visible,
+      select:focus-visible,
+      summary:focus-visible,
+      #plot:focus-visible {
+        outline: 2px solid var(--color-focus);
+        outline-offset: 2px;
+      }
+      .workbench {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 308px;
+        gap: var(--pad);
+        padding: var(--pad);
+      }
+      .graph,
+      aside {
+        min-width: 0;
+      }
+      .heading {
+        min-height: 36px;
+      }
+      .heading h2 {
+        font-size: var(--text-md);
+      }
+      .caption {
+        font-size: 0.8125rem;
+      }
+      #plot {
+        width: 100%;
+        height: 277px;
+        touch-action: pan-y;
+        cursor: crosshair;
+        position: relative;
+        border-radius: 4px;
+        margin-top: 4px;
+      }
+      #plot svg {
+        width: 100%;
+        height: 100%;
+      }
+      #plot text {
+        font: var(--text-xs) var(--font-body);
+        font-variant-numeric: tabular-nums;
+        fill: var(--color-muted);
+      }
+      .gridline {
+        stroke: var(--color-rule);
+      }
+      .base {
+        stroke: var(--edge);
+        stroke-width: 1.5;
+      }
+      .cursor {
+        stroke: var(--color-muted);
+        stroke-dasharray: 3 4;
+      }
+      .track {
+        stroke: var(--series);
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        fill: none;
+        stroke-width: 2.6;
+      }
+      .marker {
+        fill: var(--series);
+        stroke: var(--color-paper);
+        stroke-width: 1.8;
+      }
+      .empty {
+        display: grid;
+        place-content: center;
+        text-align: center;
+        height: 100%;
+        background: var(--color-paper-2);
+        padding: var(--space-3xl);
+        color: var(--color-muted);
+        font-size: var(--text-sm);
+      }
+      #hint,
+      #note {
+        font-size: 0.8125rem;
+        margin-top: 4px;
+      }
+      #note {
+        color: var(--color-ink-2);
+      }
+      #note:empty {
+        display: none;
+      }
+      aside {
+        padding-left: var(--pad);
+        border-left: 1px solid var(--color-rule);
+      }
+      .period {
+        gap: 4px;
+      }
+      .period button {
+        display: grid;
+        place-items: center;
+        width: 36px;
+        height: 36px;
+        border: 1px solid var(--color-rule);
+        border-radius: var(--radius);
+      }
+      #period {
+        font-size: var(--text-sm);
+        font-weight: 650;
+      }
+      .series {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+        padding-block: 16px;
+        border-bottom: 1px solid var(--color-rule);
+      }
+      .series:last-child {
+        border: 0;
+        padding-bottom: 0;
+      }
+      .key {
+        gap: 8px;
+        font-weight: 620;
+        font-size: var(--text-sm);
+      }
+      .key:before {
+        content: '';
+        display: block;
+        width: 20px;
+        height: 3px;
+        background: var(--series);
+        border-radius: 2px;
+      }
+      .amount {
+        font-size: var(--text-xl);
+        letter-spacing: -0.03em;
+        line-height: 1.25;
+      }
+      .metric {
+        font-size: 0.8125rem;
+      }
+      .metric strong {
+        color: var(--color-ink-2);
+        font-weight: 550;
+      }
+      .up {
+        color: var(--up);
+      }
+      .down {
+        color: var(--down);
+      }
+      .yoy {
+        font-weight: 600;
+      }
+      .series .yoy {
+        font-size: var(--text-sm);
+      }
+      .series .row:last-child {
+        gap: 4px;
+      }
+      .mobile-keys {
+        display: none;
+      }
+      .extra {
+        margin: 12px 0;
+        overflow: clip;
+      }
+      details + details {
+        border-top: 1px solid var(--color-rule);
+      }
+      summary {
+        padding: 12px var(--pad);
+        cursor: pointer;
+        font-weight: 600;
+        font-size: var(--text-sm);
+      }
+      summary small {
+        float: right;
+        font-weight: 400;
+        font-size: 0.8125rem;
+      }
+      .body {
+        padding: 0px var(--pad) 16px;
+      }
+      .body p {
+        max-width: 74ch;
+        margin: 4px 0 8px;
+      }
+      .body p:last-child {
+        margin-bottom: 0;
+      }
+      .body b {
+        color: var(--color-ink);
+      }
+      .compare .heading {
+        padding: 16px var(--pad);
+        flex-wrap: wrap;
+      }
+      .compare .sub {
+        font-size: 0.8125rem;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        table-layout: fixed;
+        font-size: var(--text-sm);
+      }
+      th,
+      td {
+        text-align: right;
+        padding: 0 var(--pad);
+        border-block-start: 1px solid var(--color-rule);
+        height: 44px;
+      }
+      th {
+        font-weight: 550;
+      }
+      th:first-child {
+        text-align: left;
+        width: 31%;
+      }
+      thead {
+        color: var(--color-muted);
+        background: var(--color-paper-2);
+        font-size: 0.8125rem;
+      }
+      th button {
+        font-weight: inherit;
+        min-height: 42px;
+        width: 100%;
+        text-align: inherit;
+      }
+      thead button:hover {
+        color: var(--color-ink);
+        text-decoration: underline;
+      }
+      thead [aria-sort] {
+        color: var(--color-ink);
+        font-weight: 700;
+      }
+      th i {
+        display: inline-block;
+        margin-left: 4px;
+        font-style: normal;
+      }
+      #areas tr,
+      #national tr {
+        cursor: pointer;
+      }
+      tr.selected {
+        background: var(--active);
+      }
+      .selected th {
+        box-shadow: inset 3px 0 var(--HDB);
+      }
+      .compare tbody th button:hover {
+        text-decoration: underline;
+      }
+      #national {
+        background: var(--color-paper-2);
+        font-weight: 650;
+      }
+      #national th {
+        font-weight: 650;
+      }
+      .meter {
+        display: inline-block;
+        position: relative;
+        vertical-align: middle;
+        width: calc(100% - 80px);
+        height: 16px;
+        border-left: 1px solid var(--edge);
+        margin-right: 4px;
+      }
+      .meter span {
+        position: absolute;
+        left: 0;
+        top: 5px;
+        background: currentColor;
+        height: 6px;
+        border-radius: 0 2px 2px 0;
+        opacity: 0.6;
+      }
+      .change {
+        display: inline-block;
+        min-width: 64px;
+      }
+      .missing {
+        color: var(--color-muted);
+      }
+      .compare footer {
+        padding: 12px var(--pad);
+        font-size: 0.8125rem;
+        color: var(--color-muted);
+        border-top: 1px solid var(--color-rule);
+      }
+      .matched th,
+      .matched td {
+        padding-inline: 8px;
+      }
+      .matched th:first-child {
+        width: 32%;
+      }
+      .matched td:nth-child(2) {
+        text-align: center;
+      }
+      .matched th:nth-child(2) {
+        text-align: center;
+      }
+      .matched td:last-child {
+        font-weight: 650;
+      }
+      #problem {
+        color: var(--down);
+        padding-block: 16px;
+      }
+      @media (max-width: 1000px) {
+        :root {
+          --gutter: 20px;
+          --pad: 16px;
+        }
+        .area-wrap label {
+          display: none;
+        }
+        .switch button {
+          padding-inline: 8px;
+        }
+        .workbench {
+          grid-template-columns: minmax(0, 1fr) 284px;
+        }
+        .heading .caption {
+          font-size: var(--text-xs);
+        }
+        .controls {
+          gap: 8px;
+        }
+        select {
+          min-width: 155px;
+        }
+        .snapshot {
+          font-size: var(--text-xs);
+        }
+      }
+      @media (max-width: 820px) {
+        .workbench {
+          grid-template-columns: minmax(0, 1fr);
+          gap: 12px;
+        }
+        aside {
+          border: 0;
+          border-top: 1px solid var(--color-rule);
+          padding: 12px 0 0;
+        }
+        .period {
+          justify-content: center;
+          gap: 16px;
+        }
+        #readout {
+          display: flex;
+        }
+        .series {
+          flex: 1;
+          min-width: 0;
+          border: 0;
+          padding: 8px 12px 0;
+          border-right: 1px solid var(--color-rule);
+        }
+        .series:first-child {
+          padding-left: 0;
+        }
+        .series:last-child {
+          padding-right: 0;
+        }
+        .controls {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+        }
+        .switch button {
+          flex: auto;
+        }
+        .area-wrap {
+          grid-column: 1/-1;
+          width: 100%;
+        }
+        .area-wrap label {
+          display: block;
+        }
+        select {
+          flex: auto;
+        }
+        .mobile-keys {
+          display: flex;
+          gap: var(--space-3xl);
+          margin-top: 8px;
+        }
+        .mobile-keys .key {
+          font-size: 0.8125rem;
+        }
+        #plot {
+          height: 242px;
+        }
+        .amount {
+          font-size: var(--text-lg);
+        }
+        .meter {
+          display: none;
+        }
+        .snapshot svg {
+          display: none;
+        }
+        .bar {
+          gap: 12px;
+        }
+      }
+      @media (max-width: 640px) {
+        :root {
+          --gutter: 12px;
+          --pad: 14px;
+        }
+        .bar {
+          height: 54px;
+          gap: 8px;
+          justify-content: space-between;
+        }
+        nav a,
+        nav span {
+          padding: 8px 12px;
+        }
+        .snapshot {
+          display: none;
+        }
+        main {
+          padding-block: 16px 28px;
+        }
+        h1 {
+          font-size: var(--text-xl);
+        }
+        .headline {
+          margin-bottom: 12px;
+        }
+        .headline a {
+          display: none;
+        }
+        .sub {
+          font-size: 0.8125rem;
+        }
+        .controls {
+          display: flex;
+          gap: 8px;
+          padding: 12px var(--pad);
+        }
+        .switch {
+          width: 100%;
+        }
+        .switch button {
+          min-height: 36px;
+        }
+        .area-wrap label {
+          font-size: 0.8125rem;
+        }
+        select {
+          min-width: 0;
+          width: 1px;
+        }
+        .workbench {
+          padding-block: 12px;
+        }
+        .heading {
+          min-height: 26px;
+        }
+        .heading h2 {
+          font-size: var(--text-sm);
+        }
+        #plot {
+          height: 202px;
+          margin-top: 4px;
+        }
+        .mobile-keys {
+          gap: 16px;
+        }
+        .key {
+          gap: 4px;
+        }
+        .key:before {
+          width: 14px;
+        }
+        #hint,
+        #note {
+          font-size: var(--text-xs);
+        }
+        #readout {
+          display: block;
+          padding-top: 4px;
+        }
+        .series,
+        .series:first-child,
+        .series:last-child {
+          padding: 8px 0;
+          border-right: 0;
+          border-bottom: 1px solid var(--color-rule);
+          gap: 0px;
+        }
+        .series:last-child {
+          border-bottom: 0;
+          padding-bottom: 0;
+        }
+        .amount {
+          font-size: var(--text-md);
+        }
+        .row,
+        .series .row:last-child {
+          gap: 4px;
+        }
+        .metric,
+        .series .yoy {
+          font-size: var(--text-xs);
+        }
+        .period {
+          justify-content: space-between;
+          gap: 4px;
+        }
+        .period button {
+          width: 40px;
+          height: 38px;
+        }
+        summary small {
+          font-size: var(--text-xs);
+        }
+        .compare .heading {
+          gap: 0px;
+          padding-block: 12px;
+        }
+        .compare h2 {
+          font-size: var(--text-md);
+        }
+        th,
+        td {
+          padding-inline: 4px;
+          font-size: 0.8125rem;
+        }
+        th:first-child {
+          width: 37%;
+          padding-left: 8px;
+        }
+        td:last-child,
+        th:last-child {
+          padding-right: 8px;
+        }
+        th i {
+          margin-left: 0px;
+        }
+        thead th {
+          font-size: var(--text-xs);
+        }
+        .change {
+          min-width: 0;
+        }
+        .matched th,
+        .matched td {
+          font-size: var(--text-xs);
+          padding-inline: 0;
+          overflow-wrap: anywhere;
+        }
+        .matched th:first-child {
+          width: 26%;
+        }
+        .matched th:nth-child(2) {
+          width: 16%;
+        }
+        .matched th:nth-child(3) {
+          width: 19%;
+        }
+        .matched td:last-child,
+        .matched th:last-child {
+          width: 21%;
+        }
+        .body {
+          padding-inline: 8px;
+        }
+        .body p {
+          font-size: 0.8125rem;
+        }
+        .extra {
+          margin: 8px 0;
+        }
+        .compare .sub {
+          font-size: var(--text-xs);
+        }
+        .mobile-label {
+          display: inline;
+        }
+        .desktop-label {
+          display: none;
+        }
+      }
+      @media (min-width: 641px) {
+        .mobile-label {
+          display: none;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          scroll-behavior: auto !important;
+          transition: none !important;
+          animation: none !important;
+        }
+      }
+      #stress {
+        padding: var(--pad);
+        margin-top: 12px;
+      }
+      #stress h2 {
+        font-size: var(--text-md);
+      }
+      #stress p {
+        font-size: var(--text-sm);
+        color: var(--color-muted);
+        margin: 6px 0 12px;
+        max-width: none;
+      }
+      #stress table {
+        margin: 12px 0;
+        font-size: var(--text-sm);
+      }
+      #stress th,
+      #stress td {
+        padding: 8px 4px;
+        overflow-wrap: anywhere;
+      }
+      #stress th:first-child {
+        width: 15%;
+      }
+      #stress th:last-child {
+        width: 25%;
+      }
+      #stress strong {
+        font-weight: 650;
+      }
+      #stress p:last-child {
+        margin: 12px 0 0;
+      }
+      #stress .ranges {
+        white-space: nowrap;
+      }
+      #stress .contrast {
+        color: var(--color-ink);
+      }
+      #stress .stress-body {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+      }
+      #stress .item {
+        border-left: 3px solid var(--series);
+        padding-left: 12px;
+      }
+      #stress .item span {
+        display: block;
+        font-size: var(--text-sm);
+        color: var(--color-muted);
+      }
+      #stress .item strong {
+        margin: 5px 0;
+        display: block;
+        font-size: var(--text-lg);
+      }
+      .switch button:disabled {
+        cursor: not-allowed;
+      }
+      #sensitivity {
+        font-size: var(--text-xs);
+      }
+      @media (max-width: 700px) {
+        #stress .stress-body {
+          grid-template-columns: 1fr;
+        }
+        #stress .item strong {
+          font-size: var(--text-md);
+          margin: 0;
+        }
+        .switch button {
+          padding-inline: 6px;
+          font-size: 0.8125rem;
+        }
+        .bar {
+          gap: 2px;
+        }
+        nav a,
+        nav span {
+          padding-inline: 8px;
+        }
+      }
+    </style>
+  </head>
+  <body data-last="@@last@@">
+    <header>
+      <div class="container bar">
+        <a class="brand" href="/">purePSF</a>
+        <nav aria-label="Main">
+          <a href="/">Map</a><a href="/agents">Agents</a><span aria-current="page">Trends</span>
+        </nav>
+        <span class="snapshot"
+          ><svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="16" rx="2" />
+            <path d="M7 3v5M17 3v5M3 11h18" /></svg
+          >Resales through @@end@@</span
+        >
+      </div>
+    </header>
+    <main class="container">
+      <div class="headline">
+        <div>
+          <h1>Resale price trends</h1>
+          <p class="sub">
+            <span class="desktop-label"
+              >Compare similar homes or see what actually sold across Singapore.</span
+            ><span class="mobile-label">Resales through @@end@@</span>
+          </p>
+        </div>
+        <a href="#comparison">Compare areas</a>
+      </div>
+      <noscript
+        >Enable JavaScript to explore the HDB and URA resale snapshot. The methodology is available
+        below.</noscript
+      >
+      <p role="alert" id="problem" hidden>Could not read the data. Please refresh this page.</p>
+      <section class="panel" aria-label="Price trends" id="explore" hidden>
+        <div class="controls">
+          <div class="area-wrap">
+            <label for="area">Area</label
+            ><select name="area" id="area" aria-label="Planning area or Singapore"></select>
+          </div>
+          <div role="group" aria-label="Measurement" class="switch">
+            <button type="button" data-mode="adjusted">Adjusted</button
+            ><button type="button" data-mode="index">Raw index</button
+            ><button type="button" data-mode="price">Median PSF</button>
+          </div>
+          <div role="group" aria-label="Sales window" class="switch">
+            <button type="button" data-window="4">Trailing year</button
+            ><button type="button" title="Single quarter uses raw prices only" data-window="1">
+              Single quarter
+            </button>
+          </div>
+        </div>
+        <div class="workbench">
+          <div class="graph">
+            <div class="heading">
+              <h2 id="chart-title"></h2>
+              <span class="caption" id="unit"></span>
+            </div>
+            <div class="mobile-keys" id="keys"></div>
+            <div
+              id="plot"
+              role="slider"
+              tabindex="0"
+              aria-label="Period to inspect"
+              aria-valuemax="20"
+              aria-describedby="hint note"
+            ></div>
+            <p id="hint">Tap or drag to inspect a quarter.</p>
+            <p id="note"></p>
+          </div>
+          <aside aria-label="Selected period">
+            <div class="period">
+              <button type="button" id="back" aria-label="Previous quarter">
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12 5l-5 5 5 5" /></svg></button
+              ><span id="period"></span
+              ><button type="button" id="next" aria-label="Next quarter">
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8 5l5 5-5 5" /></svg>
+              </button>
+            </div>
+            <div id="readout" aria-live="polite" aria-atomic="true"></div>
+          </aside>
+        </div>
+      </section>
+      <section id="stress" class="panel" aria-live="polite"></section>
+      <div class="panel extra">
+        <details id="same" hidden>
+          <summary><small>EC and Condo</small>Same projects</summary>
+          <div class="body">
+            <p>
+              <b>@@priorStart@@ to @@prior@@ vs @@start@@ to @@end@@.</b> This comparison stays fixed
+              when you change the chart.
+            </p>
+            <p>
+              Raw YoY compares overall median PSF. Matched YoY uses the geometric mean of the same
+              projects’ median PSF ratios, weighted by each project’s prior-year sales. Each project
+              needs at least 10 resales in each year, with at least 3 qualifying projects per row. Unit
+              attributes are not adjusted for.
+            </p>
+            <table class="matched" aria-label="Fixed annual comparison for the same projects">
+              <thead>
+                <tr>
+                  <th>Area</th>
+                  <th>Type</th>
+                  <th>Projects</th>
+                  <th>Raw</th>
+                  <th>Matched</th>
+                </tr>
+              </thead>
+              <tbody id="matches"></tbody>
+            </table>
+          </div>
+        </details>
+        <details>
+          <summary>Methodology and coverage</summary>
+          <div class="body">
+            <p>
+              <b>Adjusted index (experimental).</b> Each point covers a year ending in September. Compare
+              adjacent, non-overlapping years within the same condo project or HDB block and flat type.
+              We fit log PSF against year, log area and the lower end of the floor band, with a separate
+              intercept for each matched group. Missing floor bands are excluded. The annual change is
+              exp(year coefficient) minus one. Annual changes are chained from 2022 Q3 = 100; a missing
+              link breaks the index, not subsequent year-on-year estimates.
+            </p>
+            <p>
+              <b>Coverage.</b> At least 30 matched sales per year and five shared projects or blocks are
+              required. The sensitivity range refits without each site in turn. This is not a confidence
+              interval. Units are not identical: lease ageing, renovation, views and exact floors are not
+              separately controlled. This is not an official price index or an appraisal.
+            </p>
+            <p>
+              <b>Sales.</b> Independent purePSF analysis of single-unit HDB and URA resales, 2021 Q3 to
+              @@end@@. EC means Executive Condominium. Condo includes Condominium only, not Apartment.
+              Data from HDB (data.gov.sg) and URA, under the
+              <a href="https://www.ura.gov.sg/ms/eservices/Maps/acceptance-grant-licence"
+                >Singapore Open Data Licence</a
+              >. Independent of both agencies.
+            </p>
+            <p>
+              <b>Geography.</b> Areas follow URA Master Plan 2019 planning boundaries, not HDB towns.
+              Singapore includes @@unmapped@@ sales without a mapped area that are excluded from area
+              results.
+            </p>
+            <p>
+              <b>Prices.</b> Median PSF is the median sale price per square foot in Singapore dollars.
+              Trailing periods pool all sales in the four quarters ending at the selected quarter,
+              starting with the window ending 2022 Q2. They do not average quarterly medians. Changes in
+              the mix of homes sold can move the median. Raw figures are not mix-adjusted.
+            </p>
+            <p>
+              <b>Raw index and YoY.</b> Each type’s median is divided by its own 2022 Q3 median and
+              multiplied by 100. YoY compares a median with the same window four quarters earlier, even
+              when no index base is available. Calculations use unrounded medians.
+            </p>
+            <p>
+              <b>Gaps.</b> Each median needs at least 20 sales. A dash means a required figure is
+              unavailable, not a zero price. Missing base medians hide the entire raw index line. Switch
+              to Median PSF to see other eligible periods.
+            </p>
+          </div>
+        </details>
+      </div>
+      <section id="comparison" tabindex="-1" class="panel compare" hidden>
+        <div class="heading">
+          <div>
+            <h2>Year-on-year change by area</h2>
+            <p id="basis" class="sub"></p>
+          </div>
+          <span class="caption">Select a column to sort or a row to chart.</span>
+        </div>
+        <table aria-label="Latest year-on-year change">
+          <thead>
+            <tr id="sorts"></tr>
+          </thead>
+          <tbody id="national"></tbody>
+          <tbody id="areas"></tbody>
+        </table>
+        <footer>
+          Singapore is shown for reference. A dash means the selected change could not be estimated.
+        </footer>
+      </section>
+    </main>
+    <script type="application/json" id="data">
+      @@data@@
+    </script>
+    <script type="application/json" id="matched">
+      @@matched@@
+    </script>
+    <script>
+      'use strict';
+      const $ = (id) => document.getElementById(id),
+        types = ['HDB', 'EC', 'Condo'],
+        plot = $('plot'),
+        base = 4,
+        last = Number(document.body.dataset.last);
+      const q = (i) => `${2021 + Math.floor((i + 2) / 4)} Q${1 + ((i + 2) % 4)}`;
+      const number = (n) => n.toLocaleString('en-US'),
+        money = (n) =>
+          n == null ? '—' : 'S$' + n.toLocaleString('en-US', { maximumFractionDigits: 0 });
+      function pct(n, places = 1) {
+        if (n == null) return '—';
+        const v = Number(n.toFixed(places));
+        return (v > 0 ? '+' : '') + v.toFixed(places) + '%';
+      }
+      const tone = (n) => (n == null ? 'missing' : n > 0 ? 'up' : n < 0 ? 'down' : '');
+      let db, areas, area, w, mode, at, sort, dir, x, y, start, series, left, right;
+      function stat(a, t, i) {
+        const row = (key) => (key < w - 1 ? null : db[a]?.[t]?.[w]?.[key]);
+        const price = (key) => {
+          const r = row(key);
+          return r && r[0] >= 20 && Number.isFinite(r[1]) && r[1] > 0 ? r[1] : null;
+        };
+        if (isAdj()) {
+          const fit = db[a]?.[t]?.adjusted?.[i];
+          return { median: price(i), fit, index: fit?.index ?? null, yoy: fit?.change ?? null };
+        }
+        const median = price(i),
+          prior = price(i - 4),
+          ref = price(base);
+        return {
+          median,
+          n: row(i)?.[0] ?? null,
+          index: median != null && ref != null ? (median / ref) * 100 : null,
+          yoy: median != null && prior != null ? (median / prior - 1) * 100 : null,
+        };
+      }
+      function restore() {
+        const h = new URLSearchParams(location.hash.slice(1));
+        area = areas.includes(h.get('area')) ? h.get('area') : 'Sengkang';
+        w = h.get('w') === '1' ? 1 : 4;
+        mode = ['price', 'index'].includes(h.get('view')) ? h.get('view') : 'adjusted';
+        at =
+          h.has('q') && Number.isInteger(+h.get('q'))
+            ? Math.max(w - 1, Math.min(last, +h.get('q')))
+            : last;
+        sort = ['Area', ...types].includes(h.get('sort')) ? h.get('sort') : 'Area';
+        dir = h.get('dir') === '-1' ? -1 : 1;
+        render();
+      }
+      function save() {
+        const h = new URLSearchParams({ area, w, view: mode, q: at, sort, dir });
+        history.replaceState(null, '', '#' + h);
+      }
+      const key = (t) => `<span class="key" style="--series:var(--${t})">${t}</span>`;
+      function isAdj() {
+        return mode === 'adjusted';
+      }
+      function stepSize() {
+        return isAdj() ? 4 : 1;
+      }
+      function snap(i) {
+        return Math.min(last, Math.max(isAdj() ? base : w - 1, Math.round(i / stepSize()) * stepSize()));
+      }
+      function diagnostics() {
+        const end = last;
+        const lines = types
+          .map((t) => {
+            const z = db[area][t],
+              r = z?.adjusted[end],
+              now = z?.['4'][end],
+              old = z?.['4'][end - 4];
+            const raw = old?.[1] && now?.[1] ? 100 * (now[1] / old[1] - 1) : null;
+            return `<div class="item" style="--series:var(--${t})">${key(t)}<strong>Raw ${pct(raw, 2)}</strong><strong>Adjusted ${pct(r?.change, 2)}</strong>${r ? `<span>Excluding one site: ${pct(r.low, 2)} to ${pct(r.high, 2)}</span><span>${number(r.sites)} ${t === 'HDB' ? 'blocks' : 'projects'}${r.low <= 0 && r.high >= 0 ? ' (sign varies)' : ''}</span><span>Matched: ${number(r.prior)} of ${number(old[0])} prior, ${number(r.current)} of ${number(now[0])} latest</span>` : '<span>Not enough comparable sales or sites.</span>'}</div>`;
+          })
+          .join('');
+        const entry = (t, i) => db[area][t]?.['4'][i]?.[1];
+        const gap = (i) =>
+          entry('EC', i) && entry('Condo', i) ? 100 * (entry('EC', i) / entry('Condo', i) - 1) : null;
+        $('stress').innerHTML =
+          `<h2>${area}: raw vs adjusted</h2><p>Years ending ${q(end - 4)} and ${q(end)}. Each refit drops one project or block. The range tests sensitivity, not statistical confidence.</p><div class="stress-body">${lines}</div>` +
+          (gap(end) != null && gap(end - 4) != null
+            ? `<p class="contrast"><b>EC vs Condo</b> — raw median PSF gap: ${pct(gap(end - 4), 2)} last year, ${pct(gap(end), 2)} this year. Negative means EC is cheaper per sq ft. Different homes sold in each period.</p>`
+            : '');
+      }
+      function inspect(i) {
+        at = snap(i);
+        $('period').textContent = w === 4 ? `${q(at - 3)} to ${q(at)}` : q(at);
+        $('back').disabled = at === start;
+        $('next').disabled = at === last;
+        plot.setAttribute('aria-valuenow', at);
+        plot.setAttribute('aria-valuetext', $('period').textContent);
+        $('readout').innerHTML = types
+          .map((t) => {
+            const s = stat(area, t, at),
+              name = mode === 'price' ? 'Median PSF' : 'Index',
+              primary = mode === 'price' ? money(s.median) : (s.index?.toFixed(1) ?? '—');
+            const note = isAdj()
+              ? s.fit?.current
+                ? `${number(s.fit.current)} matched sales`
+                : s.index === 100
+                  ? 'Base year'
+                  : 'No eligible match'
+              : s.n == null
+                ? 'No count'
+                : `${number(s.n)} ${s.n === 1 ? 'sale' : 'sales'}`;
+            return `<div class="series" data-type="${t}"><div class="row">${key(t)}<strong class="amount"><span class="visually-hidden">${name} </span>${primary}</strong></div><div class="row"><span class="metric">${mode !== 'price' ? `Raw <strong>${money(s.median)}</strong> psf` : 'Median PSF'}</span><span class="yoy ${tone(s.yoy)}">${pct(s.yoy)} YoY</span></div><div class="row"><span class="metric">${note}</span>${!isAdj() && s.median == null ? '<span class="metric">Insufficient sales</span>' : mode !== 'price' && s.index == null && s.yoy != null ? '<span class="metric">No base</span>' : ''}</div></div>`;
+          })
+          .join('');
+        if ($('marks'))
+          $('marks').innerHTML =
+            `<line class="cursor" x1="${x(at)}" x2="${x(at)}" y1="12" y2="${plot.clientHeight - 32}"/>` +
+            types.map((t) => (series[t][at] == null ? '' : dot(t, at, 5))).join('');
+      }
+      function dot(t, i, r) {
+        return `<circle class="marker" style="--series:var(--${t})" cx="${x(i)}" cy="${y(series[t][i])}" r="${r}"/>`;
+      }
+      function draw() {
+        const W = plot.clientWidth,
+          H = plot.clientHeight;
+        if (!W) return;
+        const index = mode !== 'price',
+          vals = Object.values(series).flat().filter(Number.isFinite);
+        left = index ? 35 : 48;
+        right = W - 12;
+        x = (i) => left + ((i - start) * (right - left)) / (last - start);
+        const excluded = types.filter((t) => index && series[t][base] == null);
+        const sparse = types.filter(
+          (t) => !excluded.includes(t) && series[t].slice(start).some((v) => v == null),
+        );
+        $('note').textContent = isAdj()
+          ? 'Experimental annual index. Same projects or blocks, adjusted for size, floor band and HDB flat type.' +
+            (excluded.length ? ' ' + excluded.join(', ') + ': no eligible base.' : '') +
+            (types.some((t) => series[t][last] == null && !excluded.includes(t))
+              ? ' Missing annual links break the chain.'
+              : '')
+          : [
+              excluded.length
+                ? `${excluded.join(', ')}: no eligible 2022 Q3 base. Switch to Median PSF to check other quarters.`
+                : '',
+              sparse.length ? `${sparse.join(', ')}: gaps where fewer than 20 sales are available.` : '',
+            ]
+              .filter(Boolean)
+              .join(' ');
+        if (!vals.length) {
+          plot.innerHTML =
+            '<div class="empty">No eligible ' +
+            (index ? 'index' : 'median') +
+            ' for this selection. Try another area or sales window.</div>';
+          inspect(at);
+          return;
+        }
+        const min = Math.min(...vals),
+          max = Math.max(...vals),
+          range = Math.max(max - min, max * 0.045),
+          raw = range / (W < 480 ? 4 : 5),
+          power = 10 ** Math.floor(Math.log10(raw)),
+          step = [1, 2, 2.5, 5, 10].find((n) => n * power >= raw) * power;
+        const lo = Math.floor((min - 0.035 * range) / step) * step,
+          hi = Math.ceil((max + 0.035 * range) / step) * step;
+        y = (v) => 14 + ((hi - v) / (hi - lo)) * (H - 48);
+        let svg = '';
+        const label = (i, a = 'middle') =>
+          `<text x="${x(i)}" y="${H - 9}" text-anchor="${a}">${q(i)}</text>`;
+        for (let k = 0; k <= Math.round((hi - lo) / step); k++) {
+          const v = lo + k * step;
+          svg += `<line x1="${left}" x2="${right}" y1="${y(v)}" y2="${y(v)}" class="${index && v === 100 ? 'base' : 'gridline'}"/><text text-anchor="end" x="${left - 8}" y="${y(v) + 4}">${number(+v.toFixed(2))}</text>`;
+        }
+        const ticks = isAdj()
+          ? W < 480
+            ? [4, 12, last]
+            : Array.from({ length: last / 4 }, (_, i) => 4 + i * 4)
+          : W < 480
+            ? [start, Math.round((start + last) / 2), last]
+            : W < 630
+              ? [start, 8, 14, last]
+              : [start, 8, 12, 16, last];
+        if (start === 0 && W >= 630) ticks.splice(1, 0, 4);
+        for (const i of ticks) svg += label(i, i === start ? 'start' : i === last ? 'end' : 'middle');
+        if (index) {
+          const b = x(base);
+          svg += `<line x1="${b}" x2="${b}" y1="14" y2="${H - 34}" class="base"/>`;
+        }
+        for (const t of types) {
+          const arr = series[t];
+          let path = '';
+          for (let i = start; i <= last; i += stepSize()) {
+            if (arr[i] == null) continue;
+            path += `${arr[i - stepSize()] == null ? 'M' : 'L'}${x(i)},${y(arr[i])} `;
+            if (arr[i - stepSize()] == null && arr[i + stepSize()] == null) svg += dot(t, i, 4);
+          }
+          if (path)
+            svg += `<path data-line="${t}" class="track" style="--series:var(--${t})" d="${path}"/>`;
+        }
+        plot.innerHTML = `<svg aria-hidden="true" viewBox="0 0 ${W} ${H}">${svg}<g id="marks"></g></svg>`;
+        inspect(at);
+      }
+      function compare() {
+        const record = (a) =>
+          Object.fromEntries([['Area', a], ...types.map((t) => [t, stat(a, t, last).yoy])]);
+        const rows = areas.filter((a) => a !== 'Singapore').map(record),
+          sg = record('Singapore');
+        const max = Math.max(1, ...[sg, ...rows].flatMap((r) => types.map((t) => Math.abs(r[t] ?? 0))));
+        rows.sort((a, b) => {
+          const A = a[sort],
+            B = b[sort];
+          if (A == null || B == null) return (A == null) - (B == null) || a.Area.localeCompare(b.Area);
+          return dir * (sort === 'Area' ? A.localeCompare(B) : A - B) || a.Area.localeCompare(b.Area);
+        });
+        $('basis').textContent =
+          (isAdj() ? 'Adjusted annual change' : w === 4 ? 'Raw annual change' : 'Raw quarterly YoY') +
+          ', ' +
+          q(last) +
+          ' vs ' +
+          q(last - 4);
+        for (const th of $('sorts').children) {
+          const active = th.firstChild.dataset.sort === sort;
+          if (active) th.setAttribute('aria-sort', dir === 1 ? 'ascending' : 'descending');
+          else th.removeAttribute('aria-sort');
+          th.querySelector('i').textContent = active ? (dir === 1 ? '↑' : '↓') : '↕';
+        }
+        const row = (r) =>
+          `<tr class="${area === r.Area ? 'selected' : ''}"><th scope="row"><button type="button" ${area === r.Area ? 'aria-current="true"' : ''}>${r.Area}</button></th>${types
+            .map((t) => {
+              const v = r[t];
+              return `<td class="${tone(v)}">${v == null ? '' : `<span class="meter" aria-hidden="true"><span style="width:${(Math.abs(v) / max) * 100}%"></span></span>`}<span class="change">${pct(v)}</span></td>`;
+            })
+            .join('')}</tr>`;
+        $('national').innerHTML = row(sg);
+        $('areas').innerHTML = rows.map(row).join('');
+      }
+      function render() {
+        if (isAdj()) w = 4;
+        start = isAdj() ? base : w - 1;
+        at = snap(at);
+        $('next').setAttribute('aria-label', isAdj() ? 'Next year' : 'Next quarter');
+        $('back').setAttribute('aria-label', isAdj() ? 'Previous year' : 'Previous quarter');
+        $('hint').textContent = isAdj()
+          ? 'Tap or drag to inspect a year.'
+          : 'Tap or drag to inspect a quarter.';
+        plot.setAttribute('aria-label', isAdj() ? 'Year to inspect' : 'Period to inspect');
+        diagnostics();
+        $('area').value = area;
+        plot.setAttribute('aria-valuemin', start);
+        $('chart-title').textContent = isAdj()
+          ? 'Adjusted resale index'
+          : mode === 'index'
+            ? 'Raw resale index'
+            : 'Median resale PSF';
+        $('unit').textContent = mode !== 'price' ? '2022 Q3 = 100' : 'S$ per sq ft';
+        document
+          .querySelectorAll('.switch button')
+          .forEach((b) =>
+            b.setAttribute('aria-pressed', b.dataset.mode === mode || +b.dataset.window === w),
+          );
+        series = Object.fromEntries(
+          types.map((t) => [
+            t,
+            Array.from(
+              { length: last + 1 },
+              (_, i) => stat(area, t, i)[mode !== 'price' ? 'index' : 'median'],
+            ),
+          ]),
+        );
+        draw();
+        compare();
+      }
+      function move(i) {
+        inspect(i);
+        save();
+      }
+      try {
+        db = JSON.parse($('data').textContent);
+        if (Object.keys(db).some((name) => /[<>&]/.test(name))) throw Error('Invalid area label');
+        areas = Object.keys(db).sort();
+        $('area').add(new Option('Singapore', 'Singapore'));
+        areas.filter((a) => a !== 'Singapore').forEach((a) => $('area').add(new Option(a, a)));
+        $('sorts').innerHTML = ['Area', ...types]
+          .map(
+            (t) =>
+              `<th scope="col"><button type="button" data-sort="${t}">${t}<i aria-hidden="true"></i></button></th>`,
+          )
+          .join('');
+        $('keys').innerHTML = types.map(key).join('');
+        $('explore').hidden = $('comparison').hidden = false;
+        restore();
+        $('area').onchange = (e) => {
+          area = e.target.value;
+          render();
+          save();
+        };
+        document.querySelectorAll('.switch button').forEach(
+          (b) =>
+            (b.onclick = () => {
+              if (b.dataset.window) {
+                w = +b.dataset.window;
+                if (w === 1 && isAdj()) mode = 'index';
+              } else mode = b.dataset.mode;
+              render();
+              save();
+            }),
+        );
+        document.querySelector('.headline a').onclick = (e) => {
+          e.preventDefault();
+          $('comparison').focus({ preventScroll: true });
+          $('comparison').scrollIntoView();
+        };
+        $('next').onclick = () => move(at + stepSize());
+        $('back').onclick = () => move(at - stepSize());
+        plot.onkeydown = (e) => {
+          const target = {
+            Home: start,
+            End: last,
+            ArrowLeft: at - stepSize(),
+            ArrowRight: at + stepSize(),
+            ArrowUp: at + stepSize(),
+            ArrowDown: at - stepSize(),
+            PageUp: at + 4,
+            PageDown: at - 4,
+          }[e.key];
+          if (target != null) {
+            e.preventDefault();
+            move(target);
+          }
+        };
+        function point(e) {
+          const n = Math.min(
+            last,
+            Math.max(
+              start,
+              Math.round(
+                start +
+                  ((e.clientX - plot.getBoundingClientRect().left - left) / (right - left)) *
+                    (last - start),
+              ),
+            ),
+          );
+          if (n !== at) move(n);
+        }
+        plot.onpointerdown = (e) => {
+          plot.setPointerCapture(e.pointerId);
+          point(e);
+        };
+        plot.onpointermove = (e) => {
+          if (e.buttons) point(e);
+        };
+        $('sorts').onclick = (e) => {
+          const k = e.target.closest('button')?.dataset.sort;
+          if (!k) return;
+          dir = k === sort ? -dir : k === 'Area' ? 1 : -1;
+          sort = k;
+          compare();
+          save();
+        };
+        $('areas').onclick = $('national').onclick = (e) => {
+          const row = e.target.closest('tr');
+          if (!row) return;
+          area = row.querySelector('button').textContent;
+          at = last;
+          render();
+          save();
+          $('area').focus({ preventScroll: true });
+          $('explore').scrollIntoView({ block: 'start' });
+        };
+        new ResizeObserver(draw).observe(plot);
+        window.onhashchange = () => {
+          if (location.hash !== '#comparison') restore();
+        };
+        const matched = JSON.parse($('matched').textContent).filter(
+          ([a, t]) => areas.includes(a) && types.includes(t),
+        );
+        $('matches').innerHTML = matched
+          .map(
+            ([a, t, r, n, m]) =>
+              `<tr><th scope="row">${a}</th><td>${t}</td><td>${n}</td><td class="${tone(r)}">${pct(r, 2)}</td><td class="${tone(m)}">${pct(m, 2)}</td></tr>`,
+          )
+          .join('');
+        $('same').hidden = !matched.length;
+      } catch (err) {
+        $('problem').hidden = false;
+        console.error(err);
+      }
+    </script>
+  </body>
+</html>

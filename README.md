@@ -53,6 +53,30 @@ make smoke-api             # API smoke tests
 make frontend-dev          # Vite dev server on :5173
 ```
 
+## Trends snapshot
+
+`/trends` is an independent static dashboard, not a live valuation. Vite serves it in
+local development and builds `dist/trends.html` for nginx. Only aggregates go in
+`frontend/trends/snapshot.json`; home page visitors do not load them. The raw and
+experimental adjusted indices have a common 2022 Q3 base. The latter links annual
+within-project (HDB: block and flat type) log-PSF regressions, controlling for log
+area and the lower floor-band endpoint. A broken link never resets the index.
+Leave-one-site-out sensitivity is not a confidence interval. See the dashboard for
+coverage, omissions and separate same-project median methodology.
+
+After verifying data completeness, regenerate for a closed September year-end from
+the repository root with the native ETL environment (`make etl-install`) and a
+read-only-capable `DATABASE_URL` in `.env`. For example:
+
+```bash
+etl/.venv/bin/python -m etl.trends --through-q3 2026 --output frontend/trends/snapshot.json
+make etl-test
+(cd frontend && node --test trends/render.test.mjs && npm run build)
+```
+
+Review source coverage, aggregate changes, the 2022 Q3 base and sparse cells before
+releasing the frontend. This snapshot does not refresh automatically with `make data-update`.
+
 ## Refreshing live data
 
 With Postgres running and `.env` populated, refresh every repeatable live feed
